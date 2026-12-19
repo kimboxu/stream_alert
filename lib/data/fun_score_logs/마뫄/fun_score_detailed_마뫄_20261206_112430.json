@@ -1,0 +1,336 @@
+{
+  "channel_id": "ma_mwa",
+  "channel_name": "마뫄",
+  "save_timestamp": "2026-12-06T11:24:30.361356",
+  "total_logs": 7,
+  "logs": [
+    {
+      "timestamp": "2026-12-06T11:23:56.239528",
+      "fun_score": 6.468576413242621,
+      "score_components": {
+        "chat_spike_score": 4.781998969420339,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 42.965558691754794,
+        "viewer_trend_score": 0,
+        "final_score": 6.468576413242621,
+        "baseline_chat_count": 5.2384778508163,
+        "baseline_viewer_count": 1561.9784314349029,
+        "baseline_threshold": 16.060124963399936,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.3619093065289176,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 6,
+        "viewer_count": 7,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:00:17",
+      "comment_after_openDate": "00:00:17",
+      "chat_context": [
+        "천유현: {:mTt:}{:mTt:}{:mTt:}",
+        "뫔뭄미: {:d_99:}{:d_99:}",
+        "코기궁댕이: {:mBg:}",
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "웅냥냥웅냥냥: {:mHh:}{:mHh:}{:mHh:}",
+        "코기궁댕이: {:mHi:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:01.252377",
+      "fun_score": 7.150089437183986,
+      "score_components": {
+        "chat_spike_score": 6.8787875302757175,
+        "reaction_score": 0.14356941497756473,
+        "diversity_score": 40.11564224066643,
+        "viewer_trend_score": 0,
+        "final_score": 7.150089437183986,
+        "baseline_chat_count": 5.253038154308692,
+        "baseline_viewer_count": 1532.2472438258674,
+        "baseline_threshold": 15.876734555120928,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 3.0434223304702828,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 9,
+        "viewer_count": 7,
+        "fun_keywords": {
+          "greeting": 2.0
+        }
+      },
+      "after_openDate": "00:00:22",
+      "comment_after_openDate": "00:00:22",
+      "chat_context": [
+        "천유현: {:mTt:}{:mTt:}{:mTt:}",
+        "뫔뭄미: {:d_99:}{:d_99:}",
+        "코기궁댕이: {:mBg:}",
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "웅냥냥웅냥냥: {:mHh:}{:mHh:}{:mHh:}",
+        "코기궁댕이: {:mHi:}",
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:06.257930",
+      "fun_score": 10.47355662126081,
+      "score_components": {
+        "chat_spike_score": 13.578593342635259,
+        "reaction_score": 0.5280972679989953,
+        "diversity_score": 42.047604366752445,
+        "viewer_trend_score": 0,
+        "final_score": 10.47355662126081,
+        "baseline_chat_count": 5.32468006479831,
+        "baseline_viewer_count": 1503.0845165239168,
+        "baseline_threshold": 15.709881100465973,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 6.366889514547107,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 11,
+        "viewer_count": 2,
+        "fun_keywords": {
+          "greeting": 2.0,
+          "excitement": 1.0
+        }
+      },
+      "after_openDate": "00:00:27",
+      "comment_after_openDate": "00:00:27",
+      "chat_context": [
+        "뫔뭄미: {:d_99:}{:d_99:}",
+        "코기궁댕이: {:mBg:}",
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "웅냥냥웅냥냥: {:mHh:}{:mHh:}{:mHh:}",
+        "코기궁댕이: {:mHi:}",
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하",
+        "카자리: 돌아왔다",
+        "떵템: 마뫄 : 짜누야 인터넷 바꿀생각없냐?!",
+        "순살떡볶이: 복구"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:11.263127",
+      "fun_score": 30.21141937202772,
+      "score_components": {
+        "chat_spike_score": 45.77764308123168,
+        "reaction_score": 17.129880333085087,
+        "diversity_score": 44.72515885547936,
+        "viewer_trend_score": 0,
+        "final_score": 30.21141937202772,
+        "baseline_chat_count": 5.433192181959366,
+        "baseline_viewer_count": 1474.3837805679796,
+        "baseline_threshold": 15.60976257642357,
+        "sequence_count": -3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 26.104752265314016,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 16,
+        "viewer_count": 2,
+        "fun_keywords": {
+          "greeting": 3.0,
+          "excitement": 1.0,
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:00:32",
+      "comment_after_openDate": "00:00:32",
+      "chat_context": [
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "웅냥냥웅냥냥: {:mHh:}{:mHh:}{:mHh:}",
+        "코기궁댕이: {:mHi:}",
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하",
+        "카자리: 돌아왔다",
+        "떵템: 마뫄 : 짜누야 인터넷 바꿀생각없냐?!",
+        "순살떡볶이: 복구",
+        "슈퍼스타마뫄: 휴",
+        "퍼브: 부활",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 컹;;",
+        "필더떤: 돌아와꾸나 뫄창식",
+        "메리임: ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "브라운블랙헐크소울: 뫄하"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:16.276804",
+      "fun_score": 64.57175978815019,
+      "score_components": {
+        "chat_spike_score": 67.41536725598515,
+        "reaction_score": 100,
+        "diversity_score": 42.34844522956871,
+        "viewer_trend_score": 0,
+        "final_score": 64.57175978815019,
+        "baseline_chat_count": 5.635229547440303,
+        "baseline_viewer_count": 1446.2318026835198,
+        "baseline_threshold": 15.888946254355522,
+        "sequence_count": 0,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 60.46509268143649,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 18,
+        "viewer_count": 99,
+        "fun_keywords": {
+          "greeting": 3.0,
+          "excitement": 1.0,
+          "laugh": 4.2
+        }
+      },
+      "after_openDate": "00:00:37",
+      "comment_after_openDate": "00:00:32",
+      "chat_context": [
+        "코기궁댕이: {:mHi:}",
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하",
+        "카자리: 돌아왔다",
+        "떵템: 마뫄 : 짜누야 인터넷 바꿀생각없냐?!",
+        "순살떡볶이: 복구",
+        "슈퍼스타마뫄: 휴",
+        "퍼브: 부활",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 컹;;",
+        "필더떤: 돌아와꾸나 뫄창식",
+        "메리임: ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "브라운블랙헐크소울: 뫄하",
+        "슈퍼스타마뫄: {:m55:}{:m55:}{:m55:}{:m55:}{:m55:}",
+        "sily jin: {:mHh:}{:mHh:}{:mHh:}",
+        "같아요: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 하필 딱 지자마자 튕겨가지고 ㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:21.281704",
+      "fun_score": 78.8739234810205,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 100,
+        "diversity_score": 38.739234810204984,
+        "viewer_trend_score": 0,
+        "final_score": 78.8739234810205,
+        "baseline_chat_count": 5.8716439584932445,
+        "baseline_viewer_count": 1420.472730616211,
+        "baseline_threshold": 16.819761649121677,
+        "sequence_count": 1,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 74.7672563743068,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 21,
+        "viewer_count": 99,
+        "fun_keywords": {
+          "greeting": 3.0,
+          "excitement": 2.0,
+          "laugh": 5.4
+        }
+      },
+      "after_openDate": "00:00:42",
+      "comment_after_openDate": "00:00:32",
+      "chat_context": [
+        "코기궁댕이: {:mHi:}",
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하",
+        "카자리: 돌아왔다",
+        "떵템: 마뫄 : 짜누야 인터넷 바꿀생각없냐?!",
+        "순살떡볶이: 복구",
+        "슈퍼스타마뫄: 휴",
+        "퍼브: 부활",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 컹;;",
+        "필더떤: 돌아와꾸나 뫄창식",
+        "메리임: ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "브라운블랙헐크소울: 뫄하",
+        "슈퍼스타마뫄: {:m55:}{:m55:}{:m55:}{:m55:}{:m55:}",
+        "sily jin: {:mHh:}{:mHh:}{:mHh:}",
+        "같아요: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 하필 딱 지자마자 튕겨가지고 ㅋㅋㅋ",
+        "슈퍼스타마뫄: ㅋㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 기니모닝",
+        "백늑: 살아왔구나!"
+      ]
+    },
+    {
+      "timestamp": "2026-12-06T11:24:26.287092",
+      "fun_score": 78.93340270148458,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 100,
+        "diversity_score": 39.33402701484576,
+        "viewer_trend_score": 0,
+        "final_score": 78.93340270148458,
+        "baseline_chat_count": 6.160898126006853,
+        "baseline_viewer_count": 1395.206172006829,
+        "baseline_threshold": 18.006237223347583,
+        "sequence_count": 2,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 74.82673559477088,
+        "should_create_new_highlight": true
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 22,
+        "viewer_count": 347,
+        "fun_keywords": {
+          "greeting": 3.0,
+          "excitement": 2.0,
+          "laugh": 5.4
+        }
+      },
+      "after_openDate": "00:00:47",
+      "comment_after_openDate": "00:00:32",
+      "chat_context": [
+        "뚜빵06: 뫄하",
+        "팩토리얼: 부활",
+        "달의불빛: 뫄하",
+        "카자리: 돌아왔다",
+        "떵템: 마뫄 : 짜누야 인터넷 바꿀생각없냐?!",
+        "순살떡볶이: 복구",
+        "슈퍼스타마뫄: 휴",
+        "퍼브: 부활",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 컹;;",
+        "필더떤: 돌아와꾸나 뫄창식",
+        "메리임: ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "브라운블랙헐크소울: 뫄하",
+        "슈퍼스타마뫄: {:m55:}{:m55:}{:m55:}{:m55:}{:m55:}",
+        "sily jin: {:mHh:}{:mHh:}{:mHh:}",
+        "같아요: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 하필 딱 지자마자 튕겨가지고 ㅋㅋㅋ",
+        "슈퍼스타마뫄: ㅋㅋㅋㅋㅋㅋ",
+        "Dwarfasian: 기니모닝",
+        "백늑: 살아왔구나!",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "DKLions: 돌아와서 다행이얌"
+      ]
+    }
+  ],
+  "save_type": "full_cache"
+}
