@@ -637,7 +637,7 @@ class chzzk_vod(base_vod):
         def get_link():
             return f"https://api.chzzk.naver.com/service/v1/channels/{self.uid}/videos"
 
-        return await get_message(self.performance_manager, "chzzk", get_link())
+        return await get_message(self.performance_manager, "chzzk", get_link(), needs_cookies=True)
 
     def _should_process_video(self, state_data):
         """치지직 비디오 데이터 처리 여부 확인"""

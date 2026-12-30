@@ -16,6 +16,14 @@ from session_manager import SessionManager, ConnectorConfig
 logger = logging.getLogger(__name__)
 
 
+class AuthenticationError(Exception):
+    """인증 실패 또는 인증 쿠키 누락으로 요청을 중단할 때 발생하는 예외."""
+
+    def __init__(self, message: str, status_code: Optional[int] = None):
+        super().__init__(message)
+        self.status_code = status_code
+
+
 
 # ==================== 설정 클래스 ====================
 class PlatformType(Enum):
@@ -131,7 +139,9 @@ async def get_message(
     performance_manager,
     platform: str,
     link: str,
+    needs_cookies: bool = False,
 ) -> Dict[str, Any]:
+    """플랫폼 API 요청. 인증이 필요한 호출만 needs_cookies=True로 지정한다."""
 
     start_time = datetime.now()
 
@@ -165,11 +175,14 @@ async def get_message(
                 "timeout": timeout,
             }
 
-            # 쿠키 추가
-            if config.needs_cookies:
+            # 쿠키는 호출 측에서 인증이 필요한 요청에만 명시적으로 활성화
+            if needs_cookies:
                 cookies = _get_cookies(platform)
-                if cookies:
-                    request_kwargs["cookies"] = cookies
+                if not cookies:
+                    raise AuthenticationError(
+                        f"{platform} 인증 쿠키가 없습니다. 요청을 중단합니다."
+                    )
+                request_kwargs["cookies"] = cookies
 
             # 파라미터 추가
             if config.needs_params:
@@ -209,6 +222,24 @@ async def get_message(
             )
 
             return config.response_handler(response_data)
+
+        # ===== 인증 에러: 재시도하지 않음 =====
+        except AuthenticationError as e:
+            error_msg = f"인증 오류로 요청 중단 ({platform}): {e}"
+            logger.warning(error_msg)
+            await _log_performance(
+                performance_manager,
+                platform,
+                response_time_ms=int(
+                    (datetime.now() - start_time).total_seconds() * 1000
+                ),
+                is_success=False,
+                retry_count=retry_count,
+                http_status_code=e.status_code,
+                error_type="AuthenticationError",
+                error_message=str(e),
+            )
+            return {}
 
         # ===== 타임아웃 에러 =====
         except asyncio.TimeoutError:
@@ -295,6 +326,13 @@ async def _fetch_with_retry(
     """
     try:
         async with session.get(url, **request_kwargs) as response:
+            if response.status in (401, 403):
+                # 인증 실패/권한 거부는 재시도해도 해결되지 않을 수 있으므로 즉시 중단
+                raise AuthenticationError(
+                    f"HTTP {response.status} ({platform})",
+                    status_code=response.status,
+                )
+
             if response.status != 200:
                 error_msg = f"HTTP {response.status} error for {platform}: {url}"
                 # logger.warning(error_msg)
@@ -329,7 +367,7 @@ def _get_platform_configs() -> Dict[str, PlatformConfig]:
             is_binary=False,
         ),
         "chzzk": PlatformConfig(
-            needs_cookies=True,
+            needs_cookies=False,
             needs_params=True,
             url_formatter=None,
             response_handler=lambda r: loads(r),

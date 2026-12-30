@@ -689,7 +689,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         def chzzk_getLink(uid):
             return f'https://api.chzzk.naver.com/service/v1/channels/{uid}'
         
-        data = await get_message(self.performance_manager, self.platform, chzzk_getLink(uid))
+        data = await get_message(self.performance_manager, self.platform, chzzk_getLink(uid), needs_cookies=True)
         profile_image = data["content"]["channelImageUrl"]
 
         # 유효한 프로필 이미지 확인
