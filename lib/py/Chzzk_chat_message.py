@@ -642,6 +642,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             }
         }
         if command:
+            time = datetime.now().timestamp()
             self.command_delay[command] = time
             
         await self.data.sock.send(dumps(dict(send_dict, **default_dict)))
@@ -1197,7 +1198,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             self.command_delay[command] = time
             return True
         
-        return if_after_time(self.command_delay[command], sec = 1)
+        return if_after_time(self.command_delay[command], sec = 3)
         
 
     # 채팅방 입장 시 인사 메시지 전송 함수
