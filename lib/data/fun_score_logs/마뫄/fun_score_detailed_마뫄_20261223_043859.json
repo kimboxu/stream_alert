@@ -1,0 +1,3759 @@
+{
+  "channel_id": "ma_mwa",
+  "channel_name": "마뫄",
+  "save_timestamp": "2026-12-23T04:38:59.741664",
+  "total_logs": 98,
+  "logs": [
+    {
+      "timestamp": "2026-12-23T04:30:52.831539",
+      "fun_score": 5.704705207122672,
+      "score_components": {
+        "chat_spike_score": 1.434874058509829,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.3889087296526,
+        "viewer_trend_score": 0,
+        "final_score": 5.704705207122672,
+        "baseline_chat_count": 3.7384577061640147,
+        "baseline_viewer_count": 648.0414144790088,
+        "baseline_threshold": 20.9445101804272,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.34634479935640705,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 38,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:00:19",
+      "comment_after_openDate": "00:00:19",
+      "chat_context": [
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "밀키치즈: 뫄하~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:30:57.836979",
+      "fun_score": 7.391784024526179,
+      "score_components": {
+        "chat_spike_score": 7.106668654633859,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 41.73662122112954,
+        "viewer_trend_score": 0,
+        "final_score": 7.391784024526179,
+        "baseline_chat_count": 3.705218394822159,
+        "baseline_viewer_count": 636.3774226341701,
+        "baseline_threshold": 20.65312510933762,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.9891223940912512,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 38,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:00:24",
+      "comment_after_openDate": "00:00:24",
+      "chat_context": [
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "밀키치즈: 뫄하~",
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:02.842437",
+      "fun_score": 17.17183340282018,
+      "score_components": {
+        "chat_spike_score": 30.62167902846954,
+        "reaction_score": 0.4372793467723948,
+        "diversity_score": 32.608940359771694,
+        "viewer_trend_score": 0,
+        "final_score": 17.17183340282018,
+        "baseline_chat_count": 3.7299746191131593,
+        "baseline_viewer_count": 624.9364463134048,
+        "baseline_threshold": 20.399568267796024,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 11.769171772385253,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 0,
+        "fun_keywords": {
+          "excitement": 1.0
+        }
+      },
+      "after_openDate": "00:00:29",
+      "comment_after_openDate": "00:00:29",
+      "chat_context": [
+        "팩토리얼: {:mHh:}{:mHh:}",
+        "밀키치즈: 뫄하~",
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시",
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:07.847433",
+      "fun_score": 33.39842707798898,
+      "score_components": {
+        "chat_spike_score": 64.03865254708033,
+        "reaction_score": 1.1951094969758047,
+        "diversity_score": 42.22500582710084,
+        "viewer_trend_score": 0,
+        "final_score": 33.39842707798898,
+        "baseline_chat_count": 3.811617504395716,
+        "baseline_viewer_count": 612.9876614598925,
+        "baseline_threshold": 20.337853977177684,
+        "sequence_count": -3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 27.99576544755405,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 12,
+        "viewer_count": 0,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "greeting": 2.0
+        }
+      },
+      "after_openDate": "00:00:34",
+      "comment_after_openDate": "00:00:34",
+      "chat_context": [
+        "밀키치즈: 뫄하~",
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시",
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나",
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:12.853610",
+      "fun_score": 53.80462366448732,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 15.801693844108014,
+        "diversity_score": 40.641155112549185,
+        "viewer_trend_score": 0,
+        "final_score": 53.80462366448732,
+        "baseline_chat_count": 3.9681793777116696,
+        "baseline_viewer_count": 601.2673373727794,
+        "baseline_threshold": 20.587572134865194,
+        "sequence_count": 0,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 48.401962034052396,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 15,
+        "viewer_count": 0,
+        "fun_keywords": {
+          "excitement": 2.0,
+          "greeting": 3.0,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:00:39",
+      "comment_after_openDate": "00:00:39",
+      "chat_context": [
+        "밀키치즈: 뫄하~",
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시",
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나",
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하",
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:17.857826",
+      "fun_score": 49.06426074382236,
+      "score_components": {
+        "chat_spike_score": 87.21301355416597,
+        "reaction_score": 18.946944979679888,
+        "diversity_score": 41.34321150543712,
+        "viewer_trend_score": 0,
+        "final_score": 49.06426074382236,
+        "baseline_chat_count": 4.179107788009823,
+        "baseline_viewer_count": 589.7711058822118,
+        "baseline_threshold": 21.22268216011157,
+        "sequence_count": 1,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 43.66159911338743,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 16,
+        "viewer_count": 0,
+        "fun_keywords": {
+          "excitement": 2.0,
+          "greeting": 4.0,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:00:44",
+      "comment_after_openDate": "00:00:44",
+      "chat_context": [
+        "밀키치즈: 뫄하~",
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시",
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나",
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하",
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요",
+        "감자사신: 뫄하"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:22.863486",
+      "fun_score": 53.096716089971416,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 14.461153475218023,
+        "diversity_score": 37.58370047406014,
+        "viewer_trend_score": 0,
+        "final_score": 53.096716089971416,
+        "baseline_chat_count": 4.4051232471030755,
+        "baseline_viewer_count": 578.4946823377439,
+        "baseline_threshold": 21.75501314263212,
+        "sequence_count": 2,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 47.69405445953649,
+        "should_create_new_highlight": true
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 19,
+        "viewer_count": 180,
+        "fun_keywords": {
+          "excitement": 2.0,
+          "greeting": 4.0,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:00:49",
+      "comment_after_openDate": "00:00:44",
+      "chat_context": [
+        "희ㅎ희: 매맹 지각",
+        "팩토리얼: 안건드렸는데 복구됨?",
+        "오렌지 마멀레이드: 왔다 다시",
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나",
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하",
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요",
+        "감자사신: 뫄하",
+        "판저: 인터넷 아예 나간 건 또 오랜만이네",
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:27.869654",
+      "fun_score": 33.48234306743841,
+      "score_components": {
+        "chat_spike_score": 58.786190853364104,
+        "reaction_score": 10.666842117380407,
+        "diversity_score": 38.28504548210442,
+        "viewer_trend_score": 0,
+        "final_score": 33.48234306743841,
+        "baseline_chat_count": 4.684177290618464,
+        "baseline_viewer_count": 570.8754640114463,
+        "baseline_threshold": 22.354266502985247,
+        "sequence_count": 3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 28.07968143700348,
+        "should_create_new_highlight": false
+      },
+      "reason": "💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 16,
+        "viewer_count": 76,
+        "fun_keywords": {
+          "excitement": 2.0,
+          "greeting": 4.0,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:00:54",
+      "comment_after_openDate": "00:00:54",
+      "chat_context": [
+        "밀키치즈: 아이고",
+        "이파일: 와 새벽뱅",
+        "팩토리얼: 이번엔 인터넷이구나",
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하",
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요",
+        "감자사신: 뫄하",
+        "판저: 인터넷 아예 나간 건 또 오랜만이네",
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:32.874483",
+      "fun_score": 18.43920475920556,
+      "score_components": {
+        "chat_spike_score": 25.598784090470257,
+        "reaction_score": 2.1310469255784352,
+        "diversity_score": 40.30437840820414,
+        "viewer_trend_score": 15,
+        "final_score": 18.43920475920556,
+        "baseline_chat_count": 4.9005358208218395,
+        "baseline_viewer_count": 561.4134451395474,
+        "baseline_threshold": 22.567035326897592,
+        "sequence_count": 4,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 13.036543128770631,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 14,
+        "viewer_count": 294,
+        "fun_keywords": {
+          "greeting": 4.0,
+          "excitement": 1.0,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:00:59",
+      "comment_after_openDate": "00:00:59",
+      "chat_context": [
+        "졸다가코베인: 뫄하",
+        "카자리: 이번엔 인터넷이야?",
+        "판저: {:m55:}{:m55:}{:m55:}",
+        "휘나민: 휴우~",
+        "초코칩과쟈: 뫄하",
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요",
+        "감자사신: 뫄하",
+        "판저: 인터넷 아예 나간 건 또 오랜만이네",
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}",
+        "팩토리얼: 아직 살아있네"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:37.879685",
+      "fun_score": 9.804379555735395,
+      "score_components": {
+        "chat_spike_score": 10.967413808184276,
+        "reaction_score": 0.86571396441066,
+        "diversity_score": 46.09329152729271,
+        "viewer_trend_score": 0,
+        "final_score": 9.804379555735395,
+        "baseline_chat_count": 5.074517575927726,
+        "baseline_viewer_count": 556.3005000684792,
+        "baseline_threshold": 22.48811120644332,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 4.401717925300467,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 10,
+        "viewer_count": 180,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "reaction": 1.0,
+          "greeting": 2.0
+        }
+      },
+      "after_openDate": "00:01:04",
+      "comment_after_openDate": "00:01:04",
+      "chat_context": [
+        "오호이양: 아니 방장 새벽4시30분 출근이라니 지각이야!!!!!",
+        "haeru: 뫄하",
+        "밀키치즈: 잠시 끊겼나보네요",
+        "감자사신: 뫄하",
+        "판저: 인터넷 아예 나간 건 또 오랜만이네",
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}",
+        "팩토리얼: 아직 살아있네",
+        "가지런한어향가지: 뫄태식이 돌아왔구나"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:42.885211",
+      "fun_score": 12.234894991600274,
+      "score_components": {
+        "chat_spike_score": 7.173585506645752,
+        "reaction_score": 0.09874332818422207,
+        "diversity_score": 44.771585151544194,
+        "viewer_trend_score": 30,
+        "final_score": 12.234894991600274,
+        "baseline_chat_count": 5.168692799875988,
+        "baseline_viewer_count": 549.1056345071698,
+        "baseline_threshold": 22.245598257281788,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 6.530189784477603,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 294,
+        "fun_keywords": {
+          "greeting": 1.0
+        }
+      },
+      "after_openDate": "00:01:09",
+      "comment_after_openDate": "00:01:09",
+      "chat_context": [
+        "감자사신: 뫄하",
+        "판저: 인터넷 아예 나간 건 또 오랜만이네",
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}",
+        "팩토리얼: 아직 살아있네",
+        "가지런한어향가지: 뫄태식이 돌아왔구나",
+        "뫄동석: 휴 컴터가 승천궁 안썼네"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:47.889629",
+      "fun_score": 11.405949729629647,
+      "score_components": {
+        "chat_spike_score": 6.981922325501381,
+        "reaction_score": 0.30990299178854214,
+        "diversity_score": 36.711137856174616,
+        "viewer_trend_score": 30,
+        "final_score": 11.405949729629647,
+        "baseline_chat_count": 5.222827393542359,
+        "baseline_viewer_count": 544.2280147753927,
+        "baseline_threshold": 22.054193610841956,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 5.701244522506975,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 294,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:14",
+      "comment_after_openDate": "00:01:14",
+      "chat_context": [
+        "팩토리얼: 한동안 안튕기다 튕기더니 오늘은 인터넷이구나",
+        "졸다가코베인: 지고쿠",
+        "meow23: 뫄하{:d_41:}{:d_53:}",
+        "팩토리얼: 아직 살아있네",
+        "가지런한어향가지: 뫄태식이 돌아왔구나",
+        "뫄동석: 휴 컴터가 승천궁 안썼네",
+        "팩토리얼: ㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:52.895749",
+      "fun_score": 9.417416063474668,
+      "score_components": {
+        "chat_spike_score": 2.2453546252431256,
+        "reaction_score": 0.30685446151828577,
+        "diversity_score": 38.14950143659775,
+        "viewer_trend_score": 30,
+        "final_score": 9.417416063474668,
+        "baseline_chat_count": 5.256806933777829,
+        "baseline_viewer_count": 539.4436551328871,
+        "baseline_threshold": 21.850599187833176,
+        "sequence_count": -3,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 3.712710856351997,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 294,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:19",
+      "comment_after_openDate": "00:01:19",
+      "chat_context": [
+        "팩토리얼: 아직 살아있네",
+        "가지런한어향가지: 뫄태식이 돌아왔구나",
+        "뫄동석: 휴 컴터가 승천궁 안썼네",
+        "팩토리얼: ㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:31:57.900651",
+      "fun_score": 9.184670843846934,
+      "score_components": {
+        "chat_spike_score": 3.296070365233249,
+        "reaction_score": 0.3090031407396327,
+        "diversity_score": 31.087382372700826,
+        "viewer_trend_score": 30,
+        "final_score": 9.184670843846934,
+        "baseline_chat_count": 5.232776785203997,
+        "baseline_viewer_count": 534.7507724467463,
+        "baseline_threshold": 21.612876726495443,
+        "sequence_count": -4,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.7928868193207554,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 294,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:24",
+      "comment_after_openDate": "00:01:24",
+      "chat_context": [
+        "팩토리얼: 아직 살아있네",
+        "가지런한어향가지: 뫄태식이 돌아왔구나",
+        "뫄동석: 휴 컴터가 승천궁 안썼네",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅍㅅㅍ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:02.905656",
+      "fun_score": 9.490206608470057,
+      "score_components": {
+        "chat_spike_score": 2.2638345654298444,
+        "reaction_score": 0.30940492767185307,
+        "diversity_score": 38.786595757250716,
+        "viewer_trend_score": 30,
+        "final_score": 9.490206608470057,
+        "baseline_chat_count": 5.228326093070897,
+        "baseline_viewer_count": 530.1476176775644,
+        "baseline_threshold": 21.375249430019203,
+        "sequence_count": -5,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.30553576462312293,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:29",
+      "comment_after_openDate": "00:01:29",
+      "chat_context": [
+        "가지런한어향가지: 뫄태식이 돌아왔구나",
+        "뫄동석: 휴 컴터가 승천궁 안썼네",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅍㅅㅍ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:07.910278",
+      "fun_score": 9.526428575434483,
+      "score_components": {
+        "chat_spike_score": 3.3294870996146497,
+        "reaction_score": 1.4407289357121262,
+        "diversity_score": 30.959406998942523,
+        "viewer_trend_score": 30,
+        "final_score": 9.526428575434483,
+        "baseline_chat_count": 5.204840498171381,
+        "baseline_viewer_count": 526.8752752275693,
+        "baseline_threshold": 21.148007411271184,
+        "sequence_count": -6,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.3417577315875491,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 2.0
+        }
+      },
+      "after_openDate": "00:01:34",
+      "comment_after_openDate": "00:01:34",
+      "chat_context": [
+        "뫄동석: 휴 컴터가 승천궁 안썼네",
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅍㅅㅍ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:12.915121",
+      "fun_score": 8.556155710044264,
+      "score_components": {
+        "chat_spike_score": 2.281949808328503,
+        "reaction_score": 1.4440438609877038,
+        "diversity_score": 25.960651380001266,
+        "viewer_trend_score": 30,
+        "final_score": 8.556155710044264,
+        "baseline_chat_count": 5.200923947846345,
+        "baseline_viewer_count": 523.6654999652181,
+        "baseline_threshold": 20.92580282392999,
+        "sequence_count": -7,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 2.0
+        }
+      },
+      "after_openDate": "00:01:39",
+      "comment_after_openDate": "00:01:39",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅍㅅㅍ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:17.919810",
+      "fun_score": 7.158919261415828,
+      "score_components": {
+        "chat_spike_score": 1.567070804543111,
+        "reaction_score": 0.3140369172807938,
+        "diversity_score": 33.5952632418719,
+        "viewer_trend_score": 20,
+        "final_score": 7.158919261415828,
+        "baseline_chat_count": 5.177962281963523,
+        "baseline_viewer_count": 520.5170956058831,
+        "baseline_threshold": 20.689295171112494,
+        "sequence_count": -8,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:44",
+      "comment_after_openDate": "00:01:44",
+      "chat_context": [
+        "팩토리얼: ㅍㅅㅍ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:22.924481",
+      "fun_score": 6.416708377681257,
+      "score_components": {
+        "chat_spike_score": 1.5817452070204197,
+        "reaction_score": 0.3179890344495924,
+        "diversity_score": 33.5952632418719,
+        "viewer_trend_score": 15,
+        "final_score": 6.416708377681257,
+        "baseline_chat_count": 5.13631964313238,
+        "baseline_viewer_count": 517.4288887378985,
+        "baseline_threshold": 20.430594383719093,
+        "sequence_count": -9,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:49",
+      "comment_after_openDate": "00:01:49",
+      "chat_context": [
+        "팩토리얼: ㅍㅅㅍ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:27.930208",
+      "fun_score": 7.836589347492511,
+      "score_components": {
+        "chat_spike_score": 1.0810233023715385,
+        "reaction_score": 0.3219777583979512,
+        "diversity_score": 50.03535533905933,
+        "viewer_trend_score": 15,
+        "final_score": 7.836589347492511,
+        "baseline_chat_count": 5.095473211555689,
+        "baseline_viewer_count": 514.3997283852299,
+        "baseline_threshold": 20.162648883283648,
+        "sequence_count": -10,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.4198809698112544,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:01:54",
+      "comment_after_openDate": "00:01:54",
+      "chat_context": [
+        "포잉이: ㅋㅋㅋㅋ",
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:32.934794",
+      "fun_score": 6.8507518276486845,
+      "score_components": {
+        "chat_spike_score": 0.7347351551571019,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 10,
+        "final_score": 6.8507518276486845,
+        "baseline_chat_count": 5.036287763750744,
+        "baseline_viewer_count": 511.42848557850425,
+        "baseline_threshold": 19.92697462495932,
+        "sequence_count": -11,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.4340434499674277,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:01:59",
+      "comment_after_openDate": "00:01:59",
+      "chat_context": [
+        "팩토리얼: 까까~"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:37.939487",
+      "fun_score": 6.852793862178264,
+      "score_components": {
+        "chat_spike_score": 0.7392730096672786,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 10,
+        "final_score": 6.852793862178264,
+        "baseline_chat_count": 4.95911394170783,
+        "baseline_viewer_count": 508.51405293424324,
+        "baseline_threshold": 19.676957245074743,
+        "sequence_count": -12,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.43608548449700724,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:04",
+      "comment_after_openDate": "00:02:04",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:42.944090",
+      "fun_score": 5.3548723396970885,
+      "score_components": {
+        "chat_spike_score": 0.7438918485979994,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.3548723396970885,
+        "baseline_chat_count": 4.883415683142377,
+        "baseline_viewer_count": 505.6553442421405,
+        "baseline_threshold": 19.431759241193763,
+        "sequence_count": -13,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:09",
+      "comment_after_openDate": "00:02:09",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:47.948550",
+      "fun_score": 5.356987805072195,
+      "score_components": {
+        "chat_spike_score": 0.7485928827649018,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.356987805072195,
+        "baseline_chat_count": 4.809164775280695,
+        "baseline_viewer_count": 502.8512940602307,
+        "baseline_threshold": 19.162609163637146,
+        "sequence_count": -14,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.002115465375106318,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:14",
+      "comment_after_openDate": "00:02:14",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:52.953198",
+      "fun_score": 5.359140806255169,
+      "score_components": {
+        "chat_spike_score": 0.7533773298381793,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.359140806255169,
+        "baseline_chat_count": 4.736333544777327,
+        "baseline_viewer_count": 500.10085731779907,
+        "baseline_threshold": 18.898645683261385,
+        "sequence_count": -15,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.004268466558080775,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:19",
+      "comment_after_openDate": "00:02:19",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:32:57.959269",
+      "fun_score": 5.361331894042298,
+      "score_components": {
+        "chat_spike_score": 0.7582464138095758,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.361331894042298,
+        "baseline_chat_count": 4.664894847401185,
+        "baseline_viewer_count": 497.4030089258827,
+        "baseline_threshold": 18.639770350013027,
+        "sequence_count": -16,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.006459554345209284,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:24",
+      "comment_after_openDate": "00:02:24",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:02.963468",
+      "fun_score": 6.8635616218210584,
+      "score_components": {
+        "chat_spike_score": 0.763201364429044,
+        "reaction_score": 0.06707002609329563,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 10,
+        "final_score": 6.8635616218210584,
+        "baseline_chat_count": 4.594822057918875,
+        "baseline_viewer_count": 494.7567433952198,
+        "baseline_threshold": 18.385886606734864,
+        "sequence_count": -17,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.50868928212397,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 396,
+        "fun_keywords": {}
+      },
+      "after_openDate": "00:02:29",
+      "comment_after_openDate": "00:02:29",
+      "chat_context": [
+        "밀키치즈: {:mEZ:}{:mEZ:}{:mEZ:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:07.967860",
+      "fun_score": 5.4400693283924015,
+      "score_components": {
+        "chat_spike_score": 0.768243416610326,
+        "reaction_score": 0.3145326363925167,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.4400693283924015,
+        "baseline_chat_count": 4.526089060171466,
+        "baseline_viewer_count": 492.8685144615032,
+        "baseline_threshold": 18.165579753023312,
+        "sequence_count": -18,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.085196988695313,
+        "should_create_new_highlight": false
+      },
+      "reason": "🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 359,
+        "fun_keywords": {
+          "excitement": 1.0
+        }
+      },
+      "after_openDate": "00:02:34",
+      "comment_after_openDate": "00:02:34",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:12.972410",
+      "fun_score": 5.44460708746226,
+      "score_components": {
+        "chat_spike_score": 0.7733738098047451,
+        "reaction_score": 0.3219629101670832,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.44460708746226,
+        "baseline_chat_count": 4.458670237340987,
+        "baseline_viewer_count": 490.3089484649992,
+        "baseline_threshold": 17.92226799370437,
+        "sequence_count": -19,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.08973474776517154,
+        "should_create_new_highlight": false
+      },
+      "reason": "🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "excitement": 1.0
+        }
+      },
+      "after_openDate": "00:02:39",
+      "comment_after_openDate": "00:02:39",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:17.977180",
+      "fun_score": 6.157146683324408,
+      "score_components": {
+        "chat_spike_score": 1.224838620413311,
+        "reaction_score": 2.0198976804613915,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 6.157146683324408,
+        "baseline_chat_count": 4.392540462403027,
+        "baseline_viewer_count": 488.50576137034847,
+        "baseline_threshold": 17.68369511717702,
+        "sequence_count": -20,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.8022743436273192,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:02:44",
+      "comment_after_openDate": "00:02:44",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!",
+        "팩토리얼: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:22.982161",
+      "fun_score": 6.1843627472728135,
+      "score_components": {
+        "chat_spike_score": 1.2365603121320308,
+        "reaction_score": 2.093035356044666,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 6.1843627472728135,
+        "baseline_chat_count": 4.346795088761882,
+        "baseline_viewer_count": 486.7370512129474,
+        "baseline_threshold": 17.46330751112176,
+        "sequence_count": -21,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.829490407575725,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:02:49",
+      "comment_after_openDate": "00:02:49",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!",
+        "팩토리얼: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:27.988007",
+      "fun_score": 6.212458631616563,
+      "score_components": {
+        "chat_spike_score": 1.2484118012813776,
+        "reaction_score": 2.1689110701331447,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 6.212458631616563,
+        "baseline_chat_count": 4.301924366664754,
+        "baseline_viewer_count": 485.0021587937558,
+        "baseline_threshold": 17.247654087236963,
+        "sequence_count": -22,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.8575862919194748,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:02:54",
+      "comment_after_openDate": "00:02:54",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!",
+        "팩토리얼: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:32.992505",
+      "fun_score": 6.241460986198797,
+      "score_components": {
+        "chat_spike_score": 1.2603924557999966,
+        "reaction_score": 2.247614603629329,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 6.241460986198797,
+        "baseline_chat_count": 4.257911572774124,
+        "baseline_viewer_count": 483.30043751761923,
+        "baseline_threshold": 17.036661150125504,
+        "sequence_count": -23,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.8865886465017088,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "laugh": 1.0
+        }
+      },
+      "after_openDate": "00:02:59",
+      "comment_after_openDate": "00:02:59",
+      "chat_context": [
+        "하얀악마0804: 뫄하?!",
+        "팩토리얼: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:37.997128",
+      "fun_score": 6.499750991585399,
+      "score_components": {
+        "chat_spike_score": 1.2849805182384186,
+        "reaction_score": 3.059914081573925,
+        "diversity_score": 50.03535533905933,
+        "viewer_trend_score": 0,
+        "final_score": 6.499750991585399,
+        "baseline_chat_count": 4.171569034231242,
+        "baseline_viewer_count": 479.96206878694545,
+        "baseline_threshold": 16.623852695856947,
+        "sequence_count": -24,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.1448786518883107,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "laugh": 2.0
+        }
+      },
+      "after_openDate": "00:03:04",
+      "comment_after_openDate": "00:03:04",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋ",
+        "하얀악마0804: ㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:43.002557",
+      "fun_score": 7.635671466951099,
+      "score_components": {
+        "chat_spike_score": 5.562127065419409,
+        "reaction_score": 3.30372116938677,
+        "diversity_score": 41.41597936696334,
+        "viewer_trend_score": 0,
+        "final_score": 7.635671466951099,
+        "baseline_chat_count": 4.088528234362239,
+        "baseline_viewer_count": 476.75135927653264,
+        "baseline_threshold": 16.236707046685602,
+        "sequence_count": -25,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.280799127254011,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "laugh": 2.0
+        }
+      },
+      "after_openDate": "00:03:10",
+      "comment_after_openDate": "00:03:10",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋ",
+        "하얀악마0804: ㅋㅋㅋ",
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:48.008769",
+      "fun_score": 7.917412461952397,
+      "score_components": {
+        "chat_spike_score": 5.4514143017487,
+        "reaction_score": 4.678542571678658,
+        "diversity_score": 40.60713254661884,
+        "viewer_trend_score": 0,
+        "final_score": 7.917412461952397,
+        "baseline_chat_count": 4.123382914680227,
+        "baseline_viewer_count": 473.66342729779797,
+        "baseline_threshold": 15.907803446116555,
+        "sequence_count": -26,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.560424656880202,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:03:15",
+      "comment_after_openDate": "00:03:15",
+      "chat_context": [
+        "하얀악마0804: ㅋㅋㅋ",
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:53.013411",
+      "fun_score": 7.8247578127141555,
+      "score_components": {
+        "chat_spike_score": 5.348659808884195,
+        "reaction_score": 4.52382548018128,
+        "diversity_score": 40.60713254661884,
+        "viewer_trend_score": 0,
+        "final_score": 7.8247578127141555,
+        "baseline_chat_count": 4.156904752022855,
+        "baseline_viewer_count": 470.69357783793015,
+        "baseline_threshold": 15.602250894882115,
+        "sequence_count": -27,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.465617006458986,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:03:20",
+      "comment_after_openDate": "00:03:20",
+      "chat_context": [
+        "하얀악마0804: ㅋㅋㅋ",
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:33:58.018193",
+      "fun_score": 9.334779544806146,
+      "score_components": {
+        "chat_spike_score": 8.333658826657903,
+        "reaction_score": 4.3819719831852355,
+        "diversity_score": 42.70041477854519,
+        "viewer_trend_score": 0,
+        "final_score": 9.334779544806146,
+        "baseline_chat_count": 4.189144714305501,
+        "baseline_viewer_count": 467.83729542140765,
+        "baseline_threshold": 15.30483955942001,
+        "sequence_count": -28,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 3.9734476507638483,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 6,
+        "viewer_count": 396,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:03:25",
+      "comment_after_openDate": "00:03:25",
+      "chat_context": [
+        "하얀악마0804: ㅋㅋㅋ",
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "판저: 종말이다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:03.023502",
+      "fun_score": 6.581479294516754,
+      "score_components": {
+        "chat_spike_score": 5.058173895525255,
+        "reaction_score": 0.6373080828421143,
+        "diversity_score": 41.14108616677755,
+        "viewer_trend_score": 0,
+        "final_score": 6.581479294516754,
+        "baseline_chat_count": 4.258391820430458,
+        "baseline_viewer_count": 465.090237244493,
+        "baseline_threshold": 15.076544464461175,
+        "sequence_count": -29,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.1414099661243524,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 1.2
+        }
+      },
+      "after_openDate": "00:03:30",
+      "comment_after_openDate": "00:03:30",
+      "chat_context": [
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "판저: 종말이다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:08.028113",
+      "fun_score": 9.641563192741028,
+      "score_components": {
+        "chat_spike_score": 12.197918981716237,
+        "reaction_score": 3.9901878246014384,
+        "diversity_score": 29.5544330358829,
+        "viewer_trend_score": 0,
+        "final_score": 9.641563192741028,
+        "baseline_chat_count": 4.286750917217198,
+        "baseline_viewer_count": 462.33350657226356,
+        "baseline_threshold": 14.751693172362499,
+        "sequence_count": -30,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 4.201493864348627,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:03:35",
+      "comment_after_openDate": "00:03:35",
+      "chat_context": [
+        "포잉이: 토 석 류",
+        "설귀3: 토석류다",
+        "팩토리얼: 온다 토석이",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "판저: 종말이다",
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:13.032936",
+      "fun_score": 13.702746950350868,
+      "score_components": {
+        "chat_spike_score": 4.721233679780142,
+        "reaction_score": 28.253221702030984,
+        "diversity_score": 31.02225283840509,
+        "viewer_trend_score": 0,
+        "final_score": 13.702746950350868,
+        "baseline_chat_count": 4.390505562142812,
+        "baseline_viewer_count": 459.68219328094017,
+        "baseline_threshold": 14.556281801941772,
+        "sequence_count": -31,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 8.258139862888608,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:03:40",
+      "comment_after_openDate": "00:03:40",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "판저: 종말이다",
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:18.037262",
+      "fun_score": 6.237187708207476,
+      "score_components": {
+        "chat_spike_score": 2.9913936916707273,
+        "reaction_score": 3.553288686539112,
+        "diversity_score": 38.25073940993915,
+        "viewer_trend_score": 0,
+        "final_score": 6.237187708207476,
+        "baseline_chat_count": 4.413812629446471,
+        "baseline_viewer_count": 457.132266209877,
+        "baseline_threshold": 14.523642629216935,
+        "sequence_count": -32,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.08004102488306852,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:03:45",
+      "comment_after_openDate": "00:03:45",
+      "chat_context": [
+        "판저: 종말이다",
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:23.042186",
+      "fun_score": 17.14432269479696,
+      "score_components": {
+        "chat_spike_score": 11.285394223899187,
+        "reaction_score": 27.998449464714863,
+        "diversity_score": 36.66360454627865,
+        "viewer_trend_score": 0,
+        "final_score": 17.14432269479696,
+        "baseline_chat_count": 4.397988434496438,
+        "baseline_viewer_count": 454.6798483500113,
+        "baseline_threshold": 14.206768593037532,
+        "sequence_count": -33,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 10.959959947524144,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:03:50",
+      "comment_after_openDate": "00:03:50",
+      "chat_context": [
+        "판저: 종말이다",
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치",
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:28.048132",
+      "fun_score": 40.05044490470822,
+      "score_components": {
+        "chat_spike_score": 16.593917241933337,
+        "reaction_score": 100,
+        "diversity_score": 25.831821458382198,
+        "viewer_trend_score": 0,
+        "final_score": 40.05044490470822,
+        "baseline_chat_count": 4.4477388956288655,
+        "baseline_viewer_count": 453.5005296495591,
+        "baseline_threshold": 14.262934627463173,
+        "sequence_count": 0,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 33.83798627309166,
+        "should_create_new_highlight": true
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 5.6000000000000005
+        }
+      },
+      "after_openDate": "00:03:55",
+      "comment_after_openDate": "00:03:55",
+      "chat_context": [
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치",
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋ 니으니 억까당한다",
+        "설귀3: ㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:33.053118",
+      "fun_score": 39.688199069895965,
+      "score_components": {
+        "chat_spike_score": 15.788926497906091,
+        "reaction_score": 100,
+        "diversity_score": 25.831821458382198,
+        "viewer_trend_score": 0,
+        "final_score": 39.688199069895965,
+        "baseline_chat_count": 4.515658127944442,
+        "baseline_viewer_count": 452.3437595226595,
+        "baseline_threshold": 14.755991823964097,
+        "sequence_count": 1,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 33.45101136168849,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 5.6000000000000005
+        }
+      },
+      "after_openDate": "00:04:00",
+      "comment_after_openDate": "00:04:00",
+      "chat_context": [
+        "설귀3: 토석류 봉인",
+        "팩토리얼: ㅋㅋㅋ 압수",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치",
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋ 니으니 억까당한다",
+        "설귀3: ㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:38.059408",
+      "fun_score": 40.020552407807365,
+      "score_components": {
+        "chat_spike_score": 15.055846853455371,
+        "reaction_score": 100,
+        "diversity_score": 32.45421323752447,
+        "viewer_trend_score": 0,
+        "final_score": 40.020552407807365,
+        "baseline_chat_count": 4.5822787445381445,
+        "baseline_viewer_count": 451.2091068405863,
+        "baseline_threshold": 15.232695626506313,
+        "sequence_count": 2,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 33.783364699599886,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 6.8
+        }
+      },
+      "after_openDate": "00:04:05",
+      "comment_after_openDate": "00:04:05",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋ 홋치",
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋ 니으니 억까당한다",
+        "설귀3: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:43.073196",
+      "fun_score": 38.0115797686643,
+      "score_components": {
+        "chat_spike_score": 9.596846327923544,
+        "reaction_score": 100,
+        "diversity_score": 36.929989210987046,
+        "viewer_trend_score": 0,
+        "final_score": 38.0115797686643,
+        "baseline_chat_count": 4.647625574942575,
+        "baseline_viewer_count": 450.0961487177943,
+        "baseline_threshold": 15.70663944816479,
+        "sequence_count": 3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 31.774392060456822,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 5.6000000000000005
+        }
+      },
+      "after_openDate": "00:04:10",
+      "comment_after_openDate": "00:04:10",
+      "chat_context": [
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋ 니으니 억까당한다",
+        "설귀3: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:48.077695",
+      "fun_score": 37.89441374243794,
+      "score_components": {
+        "chat_spike_score": 9.336477380753854,
+        "reaction_score": 100,
+        "diversity_score": 36.929989210987046,
+        "viewer_trend_score": 0,
+        "final_score": 37.89441374243794,
+        "baseline_chat_count": 4.692602973949673,
+        "baseline_viewer_count": 449.00447035431006,
+        "baseline_threshold": 16.133109907092738,
+        "sequence_count": 4,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 31.657226034230465,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 5.6000000000000005
+        }
+      },
+      "after_openDate": "00:04:15",
+      "comment_after_openDate": "00:04:15",
+      "chat_context": [
+        "팩토리얼: 악마한테 잘못걸려서 승천궁만 안뺏기면",
+        "가지런한어향가지: 앜",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋ 니으니 억까당한다",
+        "설귀3: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:53.082628",
+      "fun_score": 31.66511012135691,
+      "score_components": {
+        "chat_spike_score": 2.6483046329387494,
+        "reaction_score": 88.50545360511613,
+        "diversity_score": 39.21736954999635,
+        "viewer_trend_score": 0,
+        "final_score": 31.66511012135691,
+        "baseline_chat_count": 4.736720405087755,
+        "baseline_viewer_count": 447.93366488113566,
+        "baseline_threshold": 16.549186036424537,
+        "sequence_count": 5,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 25.427922413149435,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 4.6
+        }
+      },
+      "after_openDate": "00:04:20",
+      "comment_after_openDate": "00:04:20",
+      "chat_context": [
+        "설귀3: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:34:58.087656",
+      "fun_score": 11.785637888268425,
+      "score_components": {
+        "chat_spike_score": 1.7506774188650855,
+        "reaction_score": 19.23436895761555,
+        "diversity_score": 52.27522362494471,
+        "viewer_trend_score": 0,
+        "final_score": 11.785637888268425,
+        "baseline_chat_count": 4.722634310942477,
+        "baseline_viewer_count": 446.88333320860835,
+        "baseline_threshold": 16.838202504928447,
+        "sequence_count": 6,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 5.548450180060949,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:04:25",
+      "comment_after_openDate": "00:04:25",
+      "chat_context": [
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:03.093942",
+      "fun_score": 12.007072766760949,
+      "score_components": {
+        "chat_spike_score": 1.766229763272668,
+        "reaction_score": 19.949156702645926,
+        "diversity_score": 52.27522362494471,
+        "viewer_trend_score": 0,
+        "final_score": 12.007072766760949,
+        "baseline_chat_count": 4.689697542917257,
+        "baseline_viewer_count": 445.85308387765974,
+        "baseline_threshold": 16.741597469457904,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 5.769885058553473,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 393,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:04:30",
+      "comment_after_openDate": "00:04:30",
+      "chat_context": [
+        "설귀3: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋ",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:08.098432",
+      "fun_score": 5.499147927785015,
+      "score_components": {
+        "chat_spike_score": 0.7587684090175765,
+        "reaction_score": 0.5256738124236854,
+        "diversity_score": 50.0,
+        "viewer_trend_score": 0,
+        "final_score": 5.499147927785015,
+        "baseline_chat_count": 4.657390525896679,
+        "baseline_viewer_count": 444.8425329139189,
+        "baseline_threshold": 16.651073357142337,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 1,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 1.2
+        }
+      },
+      "after_openDate": "00:04:35",
+      "comment_after_openDate": "00:04:35",
+      "chat_context": [
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:13.103569",
+      "fun_score": 5.721387935311368,
+      "score_components": {
+        "chat_spike_score": 1.1786253277491303,
+        "reaction_score": 0.5424075552559915,
+        "diversity_score": 50.28284271247462,
+        "viewer_trend_score": 0,
+        "final_score": 5.721387935311368,
+        "baseline_chat_count": 4.587461219041534,
+        "baseline_viewer_count": 443.87042368460476,
+        "baseline_threshold": 16.437848542933025,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.2222400075263531,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 1.2
+        }
+      },
+      "after_openDate": "00:04:40",
+      "comment_after_openDate": "00:04:40",
+      "chat_context": [
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:18.108316",
+      "fun_score": 25.12358940896886,
+      "score_components": {
+        "chat_spike_score": 4.391773371876913,
+        "reaction_score": 63.20375954407209,
+        "diversity_score": 41.86163528402625,
+        "viewer_trend_score": 0,
+        "final_score": 25.12358940896886,
+        "baseline_chat_count": 4.537988960533459,
+        "baseline_viewer_count": 442.9169011837551,
+        "baseline_threshold": 16.2329498161153,
+        "sequence_count": -3,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 19.624441481183847,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 3.5999999999999996,
+          "reaction": 2.0
+        }
+      },
+      "after_openDate": "00:04:45",
+      "comment_after_openDate": "00:04:45",
+      "chat_context": [
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:23.112764",
+      "fun_score": 19.600347620199322,
+      "score_components": {
+        "chat_spike_score": 4.373421631653561,
+        "reaction_score": 48.53515144719764,
+        "diversity_score": 30.717624517959308,
+        "viewer_trend_score": 0,
+        "final_score": 19.600347620199322,
+        "baseline_chat_count": 4.54682261160806,
+        "baseline_viewer_count": 441.9816100331217,
+        "baseline_threshold": 16.402938845130663,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 14.101199692414308,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 3.4,
+          "reaction": 2.0
+        }
+      },
+      "after_openDate": "00:04:50",
+      "comment_after_openDate": "00:04:50",
+      "chat_context": [
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악",
+        "팩토리얼: 두번맞기 ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:28.117495",
+      "fun_score": 62.22387644964347,
+      "score_components": {
+        "chat_spike_score": 64.9674952069911,
+        "reaction_score": 100,
+        "diversity_score": 29.88503606497476,
+        "viewer_trend_score": 0,
+        "final_score": 62.22387644964347,
+        "baseline_chat_count": 4.555487363274114,
+        "baseline_viewer_count": 441.06420164928835,
+        "baseline_threshold": 16.464073300909977,
+        "sequence_count": 1,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 56.72472852185845,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 12,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 9.5,
+          "reaction": 2.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:04:55",
+      "comment_after_openDate": "00:04:55",
+      "chat_context": [
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악",
+        "팩토리얼: 두번맞기 ㅋㅋㅋㅋ",
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:33.123068",
+      "fun_score": 76.67242451568788,
+      "score_components": {
+        "chat_spike_score": 98.01042034890311,
+        "reaction_score": 100,
+        "diversity_score": 25.67735358681494,
+        "viewer_trend_score": 0,
+        "final_score": 76.67242451568788,
+        "baseline_chat_count": 4.697826444888313,
+        "baseline_viewer_count": 440.1643341137539,
+        "baseline_threshold": 17.33900073711376,
+        "sequence_count": 2,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 71.17327658790286,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 14,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 9.5,
+          "reaction": 2.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:05:00",
+      "comment_after_openDate": "00:04:55",
+      "chat_context": [
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악",
+        "팩토리얼: 두번맞기 ㅋㅋㅋㅋ",
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ",
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:38.128489",
+      "fun_score": 77.25237287753369,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 100,
+        "diversity_score": 22.523728775336874,
+        "viewer_trend_score": 0,
+        "final_score": 77.25237287753369,
+        "baseline_chat_count": 4.875684003262049,
+        "baseline_viewer_count": 439.2816720454989,
+        "baseline_threshold": 18.473455799760096,
+        "sequence_count": 3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 71.75322494974867,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 16,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 10.7,
+          "reaction": 2.0,
+          "surprise": 1.0,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:05",
+      "comment_after_openDate": "00:04:55",
+      "chat_context": [
+        "팩토리얼: 웬일로 마뫄가 악마를 안맞는다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악",
+        "팩토리얼: 두번맞기 ㅋㅋㅋㅋ",
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ",
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를",
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:43.133577",
+      "fun_score": 77.00008949314217,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 100,
+        "diversity_score": 20.00089493142175,
+        "viewer_trend_score": 0,
+        "final_score": 77.00008949314217,
+        "baseline_chat_count": 5.0883809251196785,
+        "baseline_viewer_count": 438.41588647598894,
+        "baseline_threshold": 19.597308694287126,
+        "sequence_count": 4,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 71.50094156535715,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 18,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 12.899999999999999,
+          "reaction": 2.0,
+          "surprise": 1.0,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:10",
+      "comment_after_openDate": "00:05:10",
+      "chat_context": [
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 으악 ㅋㅋㅋㅋㅋㅋ",
+        "판저: 크아악",
+        "팩토리얼: 두번맞기 ㅋㅋㅋㅋ",
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ",
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를",
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:48.138362",
+      "fun_score": 69.32860458017335,
+      "score_components": {
+        "chat_spike_score": 81.36907586096794,
+        "reaction_score": 100,
+        "diversity_score": 27.12520442737789,
+        "viewer_trend_score": 0,
+        "final_score": 69.32860458017335,
+        "baseline_chat_count": 5.335251081831391,
+        "baseline_viewer_count": 437.566654726568,
+        "baseline_threshold": 20.694849863161235,
+        "sequence_count": 5,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 63.82945665238833,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 15,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 9.5,
+          "surprise": 1.0,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:15",
+      "comment_after_openDate": "00:05:15",
+      "chat_context": [
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ",
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를",
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ",
+        "뫄동석: {:mC:}"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:53.142792",
+      "fun_score": 77.27993539526946,
+      "score_components": {
+        "chat_spike_score": 100,
+        "reaction_score": 100,
+        "diversity_score": 22.799353952694688,
+        "viewer_trend_score": 0,
+        "final_score": 77.27993539526946,
+        "baseline_chat_count": 5.520041081146775,
+        "baseline_viewer_count": 436.733660288196,
+        "baseline_threshold": 21.624727253350503,
+        "sequence_count": 6,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 71.78078746748444,
+        "should_create_new_highlight": true
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 18,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 11.899999999999999,
+          "surprise": 1.0,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:20",
+      "comment_after_openDate": "00:04:55",
+      "chat_context": [
+        "팩토리얼: 설마",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: 믿힌",
+        "리릭: 왓ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 세번맞기 ㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 3연벙 ㅋㅋㅋㅋㅋ",
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를",
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ",
+        "뫄동석: {:mC:}",
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:35:58.147670",
+      "fun_score": 55.11976483163579,
+      "score_components": {
+        "chat_spike_score": 48.54652132742234,
+        "reaction_score": 100,
+        "diversity_score": 32.73830234295735,
+        "viewer_trend_score": 0,
+        "final_score": 55.11976483163579,
+        "baseline_chat_count": 5.758657895675249,
+        "baseline_viewer_count": 435.91659270348566,
+        "baseline_threshold": 22.688854833023992,
+        "sequence_count": 7,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 49.620616903850774,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 14,
+        "viewer_count": 394,
+        "fun_keywords": {
+          "laugh": 5.8,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:25",
+      "comment_after_openDate": "00:05:25",
+      "chat_context": [
+        "리릭: 역시 운홀쭈기",
+        "팩토리얼: 악마 대신 이렇게 억까를",
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ",
+        "뫄동석: {:mC:}",
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 즉시 악마",
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:03.152179",
+      "fun_score": 44.670364502632495,
+      "score_components": {
+        "chat_spike_score": 25.055745904243715,
+        "reaction_score": 100,
+        "diversity_score": 33.95278845722823,
+        "viewer_trend_score": 0,
+        "final_score": 44.670364502632495,
+        "baseline_chat_count": 5.916232356709939,
+        "baseline_viewer_count": 435.115147450995,
+        "baseline_threshold": 23.30893383219745,
+        "sequence_count": 8,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 39.17121657484748,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 12,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 5.8,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:05:30",
+      "comment_after_openDate": "00:05:30",
+      "chat_context": [
+        "판저: 와 ㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 와 대신 악마는 안때려준다",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ",
+        "뫄동석: {:mC:}",
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 즉시 악마",
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:08.156996",
+      "fun_score": 9.935853238953984,
+      "score_components": {
+        "chat_spike_score": 9.339967276459666,
+        "reaction_score": 5.913131457446503,
+        "diversity_score": 39.58928527313183,
+        "viewer_trend_score": 0,
+        "final_score": 9.935853238953984,
+        "baseline_chat_count": 6.032553994049645,
+        "baseline_viewer_count": 434.38638583173196,
+        "baseline_threshold": 23.71736438661617,
+        "sequence_count": 9,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 4.436705311168969,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 9,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:05:35",
+      "comment_after_openDate": "00:05:35",
+      "chat_context": [
+        "설귀3: 다 갑자기 딸피됐어",
+        "포잉이: 36토석류 ㅋㅋㅋㅋㅋ",
+        "뫄동석: {:mC:}",
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 즉시 악마",
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:13.162246",
+      "fun_score": 8.193011520117986,
+      "score_components": {
+        "chat_spike_score": 9.095520913791786,
+        "reaction_score": 2.1575911314205984,
+        "diversity_score": 34.52749769485503,
+        "viewer_trend_score": 0,
+        "final_score": 8.193011520117986,
+        "baseline_chat_count": 6.0892915616834165,
+        "baseline_viewer_count": 433.67155813462927,
+        "baseline_threshold": 23.45386189347287,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.4716235848066184,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 9,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 2.4,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:05:40",
+      "comment_after_openDate": "00:05:40",
+      "chat_context": [
+        "뫄동석: {:mC:}",
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 즉시 악마",
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나",
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:18.167521",
+      "fun_score": 17.521647363214303,
+      "score_components": {
+        "chat_spike_score": 29.136346573153922,
+        "reaction_score": 7.961854975728261,
+        "diversity_score": 20.21734912576558,
+        "viewer_trend_score": 0,
+        "final_score": 17.521647363214303,
+        "baseline_chat_count": 6.14494430702403,
+        "baseline_viewer_count": 432.9703979430951,
+        "baseline_threshold": 23.162074434334322,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 9.328635843096317,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 13,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 2.4,
+          "reaction": 1.0,
+          "excitement": 1.2
+        }
+      },
+      "after_openDate": "00:05:45",
+      "comment_after_openDate": "00:05:45",
+      "chat_context": [
+        "팩토리얼: 이러면 승천궁 각 이뻐진다",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 니으니 ㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 즉시 악마",
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나",
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악",
+        "설귀3: 아아ㅏㄱ",
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:23.172713",
+      "fun_score": 6.753933416723896,
+      "score_components": {
+        "chat_spike_score": 8.36178726127295,
+        "reaction_score": 0.35122182530953666,
+        "diversity_score": 28.85762601558207,
+        "viewer_trend_score": 0,
+        "final_score": 6.753933416723896,
+        "baseline_chat_count": 6.2760129718737305,
+        "baseline_viewer_count": 432.28264393442316,
+        "baseline_threshold": 23.05422946873451,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 9,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "reaction": 1.0,
+          "excitement": 1.2
+        }
+      },
+      "after_openDate": "00:05:50",
+      "comment_after_openDate": "00:05:50",
+      "chat_context": [
+        "가지런한어향가지: 컷",
+        "여하람: 일단 먹구름 맥여야하나",
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악",
+        "설귀3: 아아ㅏㄱ",
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:28.177370",
+      "fun_score": 52.944647271646915,
+      "score_components": {
+        "chat_spike_score": 44.221045116702285,
+        "reaction_score": 100,
+        "diversity_score": 30.451769691308883,
+        "viewer_trend_score": 0,
+        "final_score": 52.944647271646915,
+        "baseline_chat_count": 6.328095603851505,
+        "baseline_viewer_count": 431.608039782397,
+        "baseline_threshold": 22.742567808220063,
+        "sequence_count": -3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 46.19071385492302,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 15,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "reaction": 1.0,
+          "excitement": 2.2,
+          "laugh": 5.6000000000000005
+        }
+      },
+      "after_openDate": "00:05:55",
+      "comment_after_openDate": "00:05:55",
+      "chat_context": [
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악",
+        "설귀3: 아아ㅏㄱ",
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고",
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:33.182235",
+      "fun_score": 61.291594030340804,
+      "score_components": {
+        "chat_spike_score": 63.541850003757425,
+        "reaction_score": 100,
+        "diversity_score": 26.977615286499642,
+        "viewer_trend_score": 0,
+        "final_score": 61.291594030340804,
+        "baseline_chat_count": 6.493902415905865,
+        "baseline_viewer_count": 430.94633406175757,
+        "baseline_threshold": 23.320031567560783,
+        "sequence_count": 0,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 54.53766061361691,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 17,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "reaction": 1.0,
+          "excitement": 2.2,
+          "laugh": 6.6000000000000005
+        }
+      },
+      "after_openDate": "00:06:00",
+      "comment_after_openDate": "00:05:55",
+      "chat_context": [
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악",
+        "설귀3: 아아ㅏㄱ",
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고",
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 이러면 1 3",
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:38.186701",
+      "fun_score": 70.19273011196513,
+      "score_components": {
+        "chat_spike_score": 83.94340610186048,
+        "reaction_score": 100,
+        "diversity_score": 24.18197366127929,
+        "viewer_trend_score": 0,
+        "final_score": 70.19273011196513,
+        "baseline_chat_count": 6.694779001713745,
+        "baseline_viewer_count": 430.2972801544968,
+        "baseline_threshold": 24.046047841849138,
+        "sequence_count": 1,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 63.43879669524124,
+        "should_create_new_highlight": true
+      },
+      "reason": "😂 폭소 반응 + 💬 채팅량 폭증",
+      "analysis_data": {
+        "message_count": 19,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "reaction": 1.0,
+          "excitement": 3.2,
+          "laugh": 6.6000000000000005
+        }
+      },
+      "after_openDate": "00:06:05",
+      "comment_after_openDate": "00:05:55",
+      "chat_context": [
+        "팩토리얼: 쪼옥",
+        "팩토리얼: 아아악",
+        "설귀3: 아아ㅏㄱ",
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고",
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 이러면 1 3",
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ",
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:43.191813",
+      "fun_score": 50.920044735846055,
+      "score_components": {
+        "chat_spike_score": 40.12374151757969,
+        "reaction_score": 100,
+        "diversity_score": 28.643610529351918,
+        "viewer_trend_score": 0,
+        "final_score": 50.920044735846055,
+        "baseline_chat_count": 6.930054827200978,
+        "baseline_viewer_count": 429.6606361579428,
+        "baseline_threshold": 24.928372406853754,
+        "sequence_count": 2,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 44.16611131912216,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 16,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "excitement": 3.2,
+          "laugh": 6.6000000000000005
+        }
+      },
+      "after_openDate": "00:06:10",
+      "comment_after_openDate": "00:06:10",
+      "chat_context": [
+        "팩토리얼: 승천궁 발동",
+        "가지런한어향가지: 앜",
+        "설귀3: ??????",
+        "haeru: 아이고",
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 이러면 1 3",
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ",
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:48.196690",
+      "fun_score": 43.10835729773179,
+      "score_components": {
+        "chat_spike_score": 22.643967967870164,
+        "reaction_score": 100,
+        "diversity_score": 29.18571712190222,
+        "viewer_trend_score": 0,
+        "final_score": 43.10835729773179,
+        "baseline_chat_count": 7.103472178904895,
+        "baseline_viewer_count": 429.03616479460294,
+        "baseline_threshold": 25.425333181784087,
+        "sequence_count": 3,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 36.3544238810079,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 14,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 6.6000000000000005,
+          "excitement": 2.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:06:15",
+      "comment_after_openDate": "00:06:15",
+      "chat_context": [
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 이러면 1 3",
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ",
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다",
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:53.201956",
+      "fun_score": 42.477045062228164,
+      "score_components": {
+        "chat_spike_score": 21.24105188897321,
+        "reaction_score": 100,
+        "diversity_score": 29.18571712190222,
+        "viewer_trend_score": 0,
+        "final_score": 42.477045062228164,
+        "baseline_chat_count": 7.235333790844234,
+        "baseline_viewer_count": 428.42363332373014,
+        "baseline_threshold": 25.763432602881007,
+        "sequence_count": 4,
+        "highlights": true,
+        "big_highlights": false,
+        "score_difference": 35.72311164550427,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 14,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 6.6000000000000005,
+          "excitement": 2.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:06:20",
+      "comment_after_openDate": "00:06:20",
+      "chat_context": [
+        "리릭: 일루와잇 ㅋㅋ",
+        "팩토리얼: 이걸 피해",
+        "카자리: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "haeru: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 1과 3",
+        "초코칩과쟈: ㄷㄷ",
+        "강나쇼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㅋㅋㅋㅋㅋ",
+        "팩토리얼: 이러면 1 3",
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ",
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다",
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:36:58.207471",
+      "fun_score": 4.021505975906283,
+      "score_components": {
+        "chat_spike_score": 2.4971571806408304,
+        "reaction_score": 1.0089663571553924,
+        "diversity_score": 25.95095337471292,
+        "viewer_trend_score": 0,
+        "final_score": 4.021505975906283,
+        "baseline_chat_count": 7.364674208763293,
+        "baseline_viewer_count": 427.8228134545804,
+        "baseline_threshold": 26.082996873103724,
+        "sequence_count": 5,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 6,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "laugh": 1.0,
+          "excitement": 1.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:06:25",
+      "comment_after_openDate": "00:06:25",
+      "chat_context": [
+        "팩토리얼: 1 3 웅장한 싸움 ㅋㅋㅋㅋ",
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다",
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를",
+        "팩토리얼: 이걸 악마를 버티네"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:03.212365",
+      "fun_score": 4.065719428534055,
+      "score_components": {
+        "chat_spike_score": 1.9181125494346651,
+        "reaction_score": 0.34362344296766073,
+        "diversity_score": 30.994817483981574,
+        "viewer_trend_score": 0,
+        "final_score": 4.065719428534055,
+        "baseline_chat_count": 7.338581637891739,
+        "baseline_viewer_count": 427.2334812613288,
+        "baseline_threshold": 25.66118116714931,
+        "sequence_count": 0,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.044213452627771765,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 397,
+        "fun_keywords": {
+          "excitement": 1.0,
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:06:30",
+      "comment_after_openDate": "00:06:30",
+      "chat_context": [
+        "haeru: 와 피1vs3",
+        "설귀3: 웅장해진다",
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를",
+        "팩토리얼: 이걸 악마를 버티네"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:08.218104",
+      "fun_score": 5.023113197904054,
+      "score_components": {
+        "chat_spike_score": 1.934047089244897,
+        "reaction_score": 0.13307520041923,
+        "diversity_score": 41.12869447618082,
+        "viewer_trend_score": 0,
+        "final_score": 5.023113197904054,
+        "baseline_chat_count": 7.293867956975249,
+        "baseline_viewer_count": 426.6554170996122,
+        "baseline_threshold": 25.248275938706985,
+        "sequence_count": -1,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.0016072219977712,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "surprise": 1.0
+        }
+      },
+      "after_openDate": "00:06:35",
+      "comment_after_openDate": "00:06:35",
+      "chat_context": [
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를",
+        "팩토리얼: 이걸 악마를 버티네",
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:13.223814",
+      "fun_score": 5.335785650045176,
+      "score_components": {
+        "chat_spike_score": 3.3615388228115606,
+        "reaction_score": 0.501374423129127,
+        "diversity_score": 36.726808528412356,
+        "viewer_trend_score": 0,
+        "final_score": 5.335785650045176,
+        "baseline_chat_count": 7.250009201637882,
+        "baseline_viewer_count": 426.18400552466755,
+        "baseline_threshold": 24.86157082710283,
+        "sequence_count": -2,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.3142796741388931,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "surprise": 1.0,
+          "laugh": 1.2
+        }
+      },
+      "after_openDate": "00:06:40",
+      "comment_after_openDate": "00:06:40",
+      "chat_context": [
+        "설귀3: 뭣",
+        "팩토리얼: 여기서 같이죽자를",
+        "팩토리얼: 이걸 악마를 버티네",
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야",
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:18.228156",
+      "fun_score": 4.801700905411957,
+      "score_components": {
+        "chat_spike_score": 2.564274097571495,
+        "reaction_score": 0.7585868308929016,
+        "diversity_score": 34.20201512236914,
+        "viewer_trend_score": 0,
+        "final_score": 4.801700905411957,
+        "baseline_chat_count": 7.2452290257025656,
+        "baseline_viewer_count": 425.72160733903587,
+        "baseline_threshold": 24.488237814517486,
+        "sequence_count": -3,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.780194929505674,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 6,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:06:45",
+      "comment_after_openDate": "00:06:45",
+      "chat_context": [
+        "팩토리얼: 이걸 악마를 버티네",
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야",
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 자결할리가없지 ㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:23.233459",
+      "fun_score": 6.144466766388176,
+      "score_components": {
+        "chat_spike_score": 4.443663501923557,
+        "reaction_score": 5.195875248607016,
+        "diversity_score": 25.860556159404698,
+        "viewer_trend_score": 0,
+        "final_score": 6.144466766388176,
+        "baseline_chat_count": 7.221420246731133,
+        "baseline_viewer_count": 425.2680502067135,
+        "baseline_threshold": 24.11183122881539,
+        "sequence_count": -4,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.1229607904818923,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:06:50",
+      "comment_after_openDate": "00:06:50",
+      "chat_context": [
+        "팩토리얼: 이걸 악마를 버티네",
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야",
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 자결할리가없지 ㅋㅋ",
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:28.238699",
+      "fun_score": 6.097086405207129,
+      "score_components": {
+        "chat_spike_score": 4.4239024999099135,
+        "reaction_score": 5.150511055339937,
+        "diversity_score": 25.611769636456863,
+        "viewer_trend_score": 0,
+        "final_score": 6.097086405207129,
+        "baseline_chat_count": 7.236306691613633,
+        "baseline_viewer_count": 424.8231650867611,
+        "baseline_threshold": 23.76829522029378,
+        "sequence_count": -5,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.075580429300846,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:06:55",
+      "comment_after_openDate": "00:06:55",
+      "chat_context": [
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야",
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 자결할리가없지 ㅋㅋ",
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ",
+        "haeru: 개억빠 심하냐"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:33.243328",
+      "fun_score": 6.075253748661799,
+      "score_components": {
+        "chat_spike_score": 4.404681102672362,
+        "reaction_score": 5.1065676293785005,
+        "diversity_score": 25.611769636456863,
+        "viewer_trend_score": 0,
+        "final_score": 6.075253748661799,
+        "baseline_chat_count": 7.250908507669981,
+        "baseline_viewer_count": 424.38678617030223,
+        "baseline_threshold": 23.43042170774932,
+        "sequence_count": -6,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.053747772755516,
+        "should_create_new_highlight": false
+      },
+      "reason": "재미있는 순간 감지",
+      "analysis_data": {
+        "message_count": 8,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:07:00",
+      "comment_after_openDate": "00:07:00",
+      "chat_context": [
+        "haeru: 기도한 보람이 있나?",
+        "가지런한어향가지: ㅈㅈ이야",
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 자결할리가없지 ㅋㅋ",
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ",
+        "haeru: 개억빠 심하냐"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:38.248874",
+      "fun_score": 9.061458784853924,
+      "score_components": {
+        "chat_spike_score": 3.3481932338934595,
+        "reaction_score": 17.74739444317998,
+        "diversity_score": 22.305534966478735,
+        "viewer_trend_score": 0,
+        "final_score": 9.061458784853924,
+        "baseline_chat_count": 7.2652311370033305,
+        "baseline_viewer_count": 423.95875081872606,
+        "baseline_threshold": 23.098590896371565,
+        "sequence_count": -7,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 5.039952808947641,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:07:05",
+      "comment_after_openDate": "00:07:05",
+      "chat_context": [
+        "팩토리얼: 역시 가엔믿고",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 자결할리가없지 ㅋㅋ",
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ",
+        "haeru: 개억빠 심하냐",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:43.253699",
+      "fun_score": 4.428922841892499,
+      "score_components": {
+        "chat_spike_score": 2.555665976144652,
+        "reaction_score": 5.079005753769415,
+        "diversity_score": 17.55171426496581,
+        "viewer_trend_score": 0,
+        "final_score": 4.428922841892499,
+        "baseline_chat_count": 7.2601599176638265,
+        "baseline_viewer_count": 423.538899503072,
+        "baseline_threshold": 22.830200930399347,
+        "sequence_count": -8,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.4074168659862156,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응 + 🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 6,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "excitement": 2.0
+        }
+      },
+      "after_openDate": "00:07:10",
+      "comment_after_openDate": "00:07:10",
+      "chat_context": [
+        "팩토리얼: 자결할리가없지 ㅋㅋ",
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ",
+        "haeru: 개억빠 심하냐",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 개억빠를 상대하는 환전"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:48.258158",
+      "fun_score": 3.501129476027996,
+      "score_components": {
+        "chat_spike_score": 1.9551365585375433,
+        "reaction_score": 1.7350652515590446,
+        "diversity_score": 21.00798449218388,
+        "viewer_trend_score": 0,
+        "final_score": 3.501129476027996,
+        "baseline_chat_count": 7.236065660038094,
+        "baseline_viewer_count": 423.12707574457323,
+        "baseline_threshold": 22.478368493347094,
+        "sequence_count": -9,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0,
+        "should_create_new_highlight": false
+      },
+      "reason": "🔥 뜨거운 반응",
+      "analysis_data": {
+        "message_count": 5,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "excitement": 2.0,
+          "laugh": 1.2
+        }
+      },
+      "after_openDate": "00:07:15",
+      "comment_after_openDate": "00:07:15",
+      "chat_context": [
+        "haeru: 와",
+        "팩토리얼: 갑자기 개억빠를 ㄷㄷ",
+        "haeru: 개억빠 심하냐",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 개억빠를 상대하는 환전"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:53.264377",
+      "fun_score": 3.558577739001599,
+      "score_components": {
+        "chat_spike_score": 1.496235402171489,
+        "reaction_score": 0.9633245366325415,
+        "diversity_score": 25.96274447034666,
+        "viewer_trend_score": 0,
+        "final_score": 3.558577739001599,
+        "baseline_chat_count": 7.1933120846181655,
+        "baseline_viewer_count": 422.723126056337,
+        "baseline_threshold": 22.115523683335955,
+        "sequence_count": -10,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.05744826297360328,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.4
+        }
+      },
+      "after_openDate": "00:07:20",
+      "comment_after_openDate": "00:07:20",
+      "chat_context": [
+        "haeru: 개억빠 심하냐",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 개억빠를 상대하는 환전",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:37:58.269364",
+      "fun_score": 4.485798973997607,
+      "score_components": {
+        "chat_spike_score": 1.5104403624306701,
+        "reaction_score": 3.945087269398231,
+        "diversity_score": 26.225746300843362,
+        "viewer_trend_score": 0,
+        "final_score": 4.485798973997607,
+        "baseline_chat_count": 7.132255957560266,
+        "baseline_viewer_count": 422.3268998861398,
+        "baseline_threshold": 21.76071487688028,
+        "sequence_count": -11,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.9846694979696111,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:25",
+      "comment_after_openDate": "00:07:25",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 개억빠를 상대하는 환전",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㄹㅇㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:03.274248",
+      "fun_score": 4.533134937637925,
+      "score_components": {
+        "chat_spike_score": 1.5247453505225932,
+        "reaction_score": 4.081416332728071,
+        "diversity_score": 26.225746300843362,
+        "viewer_trend_score": 0,
+        "final_score": 4.533134937637925,
+        "baseline_chat_count": 7.072367223651714,
+        "baseline_viewer_count": 421.9382495603168,
+        "baseline_threshold": 21.430418484817164,
+        "sequence_count": -12,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.0320054616099292,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:30",
+      "comment_after_openDate": "00:07:30",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 개억빠를 상대하는 환전",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㄹㅇㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:08.278985",
+      "fun_score": 4.342943805776223,
+      "score_components": {
+        "chat_spike_score": 1.1594908058229532,
+        "reaction_score": 1.0913406356486193,
+        "diversity_score": 34.93770752461308,
+        "viewer_trend_score": 0,
+        "final_score": 4.342943805776223,
+        "baseline_chat_count": 7.013623562335493,
+        "baseline_viewer_count": 421.55703022872353,
+        "baseline_threshold": 21.107342423395096,
+        "sequence_count": -13,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 0.8418143297482268,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:35",
+      "comment_after_openDate": "00:07:35",
+      "chat_context": [
+        "팩토리얼: 개억빠를 상대하는 환전",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㄹㅇㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:13.284181",
+      "fun_score": 5.74358821381179,
+      "score_components": {
+        "chat_spike_score": 0.8785720873627328,
+        "reaction_score": 1.1254139092692068,
+        "diversity_score": 50.10606601717798,
+        "viewer_trend_score": 0,
+        "final_score": 5.74358821381179,
+        "baseline_chat_count": 6.936883079823638,
+        "baseline_viewer_count": 421.1830998107503,
+        "baseline_threshold": 20.78680712182622,
+        "sequence_count": -14,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.2424587377837946,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:40",
+      "comment_after_openDate": "00:07:40",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㄹㅇㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:18.288791",
+      "fun_score": 5.510263507457595,
+      "score_components": {
+        "chat_spike_score": 1.1844179321186061,
+        "reaction_score": 4.67448911591524,
+        "diversity_score": 35.7492870322965,
+        "viewer_trend_score": 0,
+        "final_score": 5.510263507457595,
+        "baseline_chat_count": 6.84248987533741,
+        "baseline_viewer_count": 420.81631894236875,
+        "baseline_threshold": 20.499180776304986,
+        "sequence_count": -15,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.0091340314295993,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:45",
+      "comment_after_openDate": "00:07:45",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "포잉이: ㄹㅇㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:23.294107",
+      "fun_score": 5.773614024806205,
+      "score_components": {
+        "chat_spike_score": 0.8911691079398237,
+        "reaction_score": 1.2066044150516195,
+        "diversity_score": 50.10606601717798,
+        "viewer_trend_score": 0,
+        "final_score": 5.773614024806205,
+        "baseline_chat_count": 6.7690214689209585,
+        "baseline_viewer_count": 420.45655092419065,
+        "baseline_threshold": 20.212592678124626,
+        "sequence_count": -16,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.2724845487782095,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2,
+          "reaction": 1.0
+        }
+      },
+      "after_openDate": "00:07:50",
+      "comment_after_openDate": "00:07:50",
+      "chat_context": [
+        "포잉이: ㄹㅇㅋㅋㅋ",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:28.299280",
+      "fun_score": 5.701441442572515,
+      "score_components": {
+        "chat_spike_score": 0.8983565390482466,
+        "reaction_score": 0.9316777682371294,
+        "diversity_score": 50.17677669529664,
+        "viewer_trend_score": 0,
+        "final_score": 5.701441442572515,
+        "baseline_chat_count": 6.677837778435189,
+        "baseline_viewer_count": 420.1036616705201,
+        "baseline_threshold": 19.936519406273174,
+        "sequence_count": -17,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.2003119665445188,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:07:55",
+      "comment_after_openDate": "00:07:55",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "가지런한어향가지: ㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:33.304944",
+      "fun_score": 5.714859492000877,
+      "score_components": {
+        "chat_spike_score": 0.9056582054727372,
+        "reaction_score": 0.9654521000282692,
+        "diversity_score": 50.17677669529664,
+        "viewer_trend_score": 0,
+        "final_score": 5.714859492000877,
+        "baseline_chat_count": 6.588397520111508,
+        "baseline_viewer_count": 419.7575196593798,
+        "baseline_threshold": 19.664344715607218,
+        "sequence_count": -18,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.213730015972881,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 2,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:08:00",
+      "comment_after_openDate": "00:08:00",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "가지런한어향가지: ㅋㅋㅋ"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:38.309529",
+      "fun_score": 5.938154564462918,
+      "score_components": {
+        "chat_spike_score": 1.6828860641805639,
+        "reaction_score": 4.309070905035785,
+        "diversity_score": 38.881345640709284,
+        "viewer_trend_score": 0,
+        "final_score": 5.938154564462918,
+        "baseline_chat_count": 6.500667359526976,
+        "baseline_viewer_count": 419.41799588349244,
+        "baseline_threshold": 19.397630558131866,
+        "sequence_count": -19,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.4370250884349223,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:08:05",
+      "comment_after_openDate": "00:08:05",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "가지런한어향가지: ㅋㅋㅋ",
+        "리릭: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 술프 잘자냐"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:43.314140",
+      "fun_score": 5.984834556757155,
+      "score_components": {
+        "chat_spike_score": 1.69817076634134,
+        "reaction_score": 4.441743826108747,
+        "diversity_score": 38.881345640709284,
+        "viewer_trend_score": 0,
+        "final_score": 5.984834556757155,
+        "baseline_chat_count": 6.45285459961282,
+        "baseline_viewer_count": 419.08496380220004,
+        "baseline_threshold": 19.140285377132912,
+        "sequence_count": -20,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.4837050807291594,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.4000000000000004
+        }
+      },
+      "after_openDate": "00:08:10",
+      "comment_after_openDate": "00:08:10",
+      "chat_context": [
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "가지런한어향가지: ㅋㅋㅋ",
+        "리릭: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 술프 잘자냐"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:48.319459",
+      "fun_score": 6.033977715743726,
+      "score_components": {
+        "chat_spike_score": 1.2568912712214653,
+        "reaction_score": 1.0413730166648008,
+        "diversity_score": 51.55964738694626,
+        "viewer_trend_score": 0,
+        "final_score": 6.033977715743726,
+        "baseline_chat_count": 6.405956019668223,
+        "baseline_viewer_count": 418.75829929430193,
+        "baseline_threshold": 18.888753157447326,
+        "sequence_count": -21,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 2.53284823971573,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 3,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:08:15",
+      "comment_after_openDate": "00:08:15",
+      "chat_context": [
+        "가지런한어향가지: ㅋㅋㅋ",
+        "리릭: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 술프 잘자냐"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:53.324691",
+      "fun_score": 5.014564520189649,
+      "score_components": {
+        "chat_spike_score": 1.7354485596575284,
+        "reaction_score": 1.0710162288651093,
+        "diversity_score": 39.123077996842284,
+        "viewer_trend_score": 0,
+        "final_score": 5.014564520189649,
+        "baseline_chat_count": 6.340834140572166,
+        "baseline_viewer_count": 418.43788061179487,
+        "baseline_threshold": 18.64296985100195,
+        "sequence_count": -22,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 1.4559867811880496,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 4,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 2.2
+        }
+      },
+      "after_openDate": "00:08:20",
+      "comment_after_openDate": "00:08:20",
+      "chat_context": [
+        "가지런한어향가지: ㅋㅋㅋ",
+        "리릭: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 술프 잘자냐",
+        "가지런한어향가지: 아"
+      ]
+    },
+    {
+      "timestamp": "2026-12-23T04:38:58.329578",
+      "fun_score": 8.321198931899076,
+      "score_components": {
+        "chat_spike_score": 4.4784513984737675,
+        "reaction_score": 6.300229536994061,
+        "diversity_score": 44.15826941487663,
+        "viewer_trend_score": 0,
+        "final_score": 8.321198931899076,
+        "baseline_chat_count": 6.296077391804427,
+        "baseline_viewer_count": 418.12358833449736,
+        "baseline_threshold": 18.38239474107682,
+        "sequence_count": -23,
+        "highlights": false,
+        "big_highlights": false,
+        "score_difference": 3.9782551261228534,
+        "should_create_new_highlight": false
+      },
+      "reason": "😂 폭소 반응",
+      "analysis_data": {
+        "message_count": 7,
+        "viewer_count": 402,
+        "fun_keywords": {
+          "laugh": 3.5999999999999996
+        }
+      },
+      "after_openDate": "00:08:25",
+      "comment_after_openDate": "00:08:25",
+      "chat_context": [
+        "리릭: ㅋㅋㅋㅋㅋㅋ",
+        "팩토리얼: 술프 잘자냐",
+        "가지런한어향가지: 아",
+        "팩토리얼: ㅋㅋㅋㅋㅋㅋㅋㅋㅋㅋ",
+        "카자리: 줴줴이야~",
+        "포잉이: ㅋㅋㅋㅋㅋㅋ",
+        "설귀3: 대악마엔딩"
+      ]
+    }
+  ],
+  "save_type": "full_cache"
+}
