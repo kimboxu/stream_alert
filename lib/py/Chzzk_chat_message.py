@@ -55,7 +55,8 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         self.tasks = []  # 비동기 태스크
         self.command_task = None
         self.command_delay = {}
-        
+        self.last_connect_fail_alert_time = None  # 마지막 연결 실패 알림 시간
+        self.connect_fail_alert_interval = 600  # 연결 실패 알림 최소 간격(초)
 
         self.is_connect = False
         self.start_program = True
@@ -603,11 +604,23 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 self.start_program = False
             else:
                 asyncio.create_task(log_error(f"{self.data.channel_id} 연결 완료 {self.data.cid}", is_Do_test = self.init.DO_TEST, webhook_url=environ['chat_post_url']))
-                
+
+            self.last_connect_fail_alert_time = None  # 연결에 성공하면 알림 제한 초기화
             return True
 
         except Exception as e:
-            print(f"{datetime.now()} {self.data.channel_id} 연결 실패: {str(e)}, sock_response:{sock_response}")
+            message = f"{self.data.channel_id} 연결 실패: {str(e)}, sock_response:{sock_response}"
+
+            # retCode 105(Incorrect parameter)일 때만, 일정 간격으로 웹훅 알림
+            is_incorrect_parameter = (sock_response or {}).get('retCode') == 105
+            is_alert_time = (self.last_connect_fail_alert_time is None
+                             or if_after_time(self.last_connect_fail_alert_time, sec=self.connect_fail_alert_interval))
+
+            if is_incorrect_parameter and is_alert_time:
+                self.last_connect_fail_alert_time = datetime.now().isoformat()
+                asyncio.create_task(log_error(message, is_Do_test = self.init.DO_TEST, webhook_url=environ['chat_post_url']))  # log_error 안에서 콘솔에도 출력됨
+            else:
+                print(f"{datetime.now()} {message}")
             return False
 
     # 메시지 전송 함수
