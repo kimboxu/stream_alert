@@ -69,6 +69,11 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             if self.init.chat_json[self.data.channel_id]: 
                 asyncio.create_task(change_field_state(self.init.supabase, "chat_json", self.init.chat_json, self.data.channel_id, False))
 
+            # 채팅 연결이 꺼진 채널은 대기
+            if not self.init.is_chat_connect[self.data.channel_id]:
+                await asyncio.sleep(5)
+                continue
+
             # cid가 존제하지 않을 경우
             if not self.data.cid:
                 self.data.cid = self.title_data.loc[self.data.channel_id, 'chatChannelId']
@@ -77,11 +82,6 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                     await asyncio.sleep(60^60*24)  # 24시간 대기
                     return False
                 await asyncio.sleep(5)
-            
-            # 방송이 종료되었다면 대기(5초 마다 확인)
-            # if self.check_live_state_close() and not self.start_program:
-            #     await asyncio.sleep(5)
-            #     continue
             
             try:
                 await self._connect_and_run()   # 연결 및 실행
@@ -206,10 +206,10 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 self.run_analyzer = False
                 asyncio.create_task(self.should_offLine())
             
-            if  is_change_chatChannel or is_new_chatChannel or check_chat or is_old_chatChannel:
-                print(f"{datetime.now()} should_close_connection {self.data.channel_name} is_change_chatChannel:{is_change_chatChannel},is_new_chatChannel:{is_new_chatChannel}, check_chat:{check_chat},is_old_chatChannel:{is_old_chatChannel}")
+            if  is_change_chatChannel or is_new_chatChannel or check_chat or is_old_chatChannel or not self.init.is_chat_connect[self.data.channel_id]:
+                print(f"{datetime.now()} should_close_connection {self.data.channel_name} is_change_chatChannel:{is_change_chatChannel},is_new_chatChannel:{is_new_chatChannel}, check_chat:{check_chat},is_old_chatChannel:{is_old_chatChannel}, is_chat_connect:{self.init.is_chat_connect[self.data.channel_id]}")
 
-            return not self.run_analyzer and (is_change_chatChannel or is_new_chatChannel or check_chat) or is_old_chatChannel
+            return not self.run_analyzer and (is_change_chatChannel or is_new_chatChannel or check_chat) or is_old_chatChannel or not self.init.is_chat_connect[self.data.channel_id]
 
         json_loads = loads
         message_buffer = []

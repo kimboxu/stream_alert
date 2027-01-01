@@ -116,8 +116,12 @@ class afreeca_chat_message(ChatMessageWithAnalyzer):
                     )
                 )
 
-            # 방송이 종료되었거나 비밀번호가 설정된 경우 대기
-            if self.check_live_state_close() or await self.check_is_passwordDict():
+            # 연결이 꺼졌거나, 방송이 종료되었거나, 비밀번호가 설정된 경우 대기
+            if (
+                not self.init.is_chat_connect[self.data.channel_id]
+                or self.check_live_state_close()
+                or await self.check_is_passwordDict()
+            ):
                 await asyncio.sleep(5)
                 continue
 
@@ -211,6 +215,9 @@ class afreeca_chat_message(ChatMessageWithAnalyzer):
                     await log_error(
                         f"Error cancelling task for {self.data.channel_id}.{cancel_error}"
                     )
+
+        # 처리하지 못한 이전 연결의 메시지는 버림
+        self.data.message_queue = asyncio.Queue()
         await self.stop_analyzer()
 
         print(f"{datetime.now()} {self.data.channel_id} 연결 정리 완료")
@@ -325,8 +332,13 @@ class afreeca_chat_message(ChatMessageWithAnalyzer):
 
         while True:
             try:
+                # 수동으로 끈 상태인지 먼저 확인
+                is_manual_close = not self.init.is_chat_connect[self.data.channel_id]
+                if is_manual_close:
+                    self.run_analyzer = False
+
                 # 연결 종료 조건 확인
-                if await should_close_connection():
+                if is_manual_close or await should_close_connection():
                     try:
                         await self.data.sock.close()
                         await self.data.sock.wait_closed()
@@ -335,10 +347,12 @@ class afreeca_chat_message(ChatMessageWithAnalyzer):
 
                 # 소켓이 닫혔는지 확인
                 if self.data.sock.state.name == "CLOSED":
-                    asyncio.create_task(self.should_offLine())
+                    # 수동 종료는 방송 종료가 아니므로 오프라인 처리를 하지 않음
+                    if not is_manual_close:
+                        asyncio.create_task(self.should_offLine())
                     asyncio.create_task(
                         log_error(
-                            f"{self.data.channel_id}: 연결 종료",
+                            f"{self.data.channel_id}: 연결 종료 (수동:{is_manual_close})",
                             webhook_url=environ["chat_post_url"],
                         )
                     )
