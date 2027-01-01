@@ -188,6 +188,7 @@ def _set_simple_attributes(init: initVar, update_data: Dict[str, Any]) -> None:
     """단순 속성들을 설정합니다."""
     simple_attributes = {
         'chat_json': 'chat_json',
+        'is_chat_connect': 'is_chat_connect',
         'is_vod_json': 'is_vod_json',
         'is_vod_chat_json': 'is_vod_chat_json',
         'is_use_description': 'is_use_description',
