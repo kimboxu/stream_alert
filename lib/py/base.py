@@ -144,6 +144,7 @@ async def userDataVar(init: initVar):
             "COMPRESSION_ERROR",
             "PROTOCOL_ERROR",
             "timed out",
+            "WinError 10035",
             "None",
 
             # 5xx 서버 에러
