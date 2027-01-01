@@ -618,7 +618,8 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
 
             if is_incorrect_parameter and is_alert_time:
                 self.last_connect_fail_alert_time = datetime.now().isoformat()
-                asyncio.create_task(log_error(message, is_Do_test = self.init.DO_TEST, webhook_url=environ['chat_post_url']))  # log_error 안에서 콘솔에도 출력됨
+                asyncio.create_task(log_error(message))  # log_error 안에서 콘솔에도 출력됨
+                await asyncio.sleep(60^60*3)  # 1시간 대기
             else:
                 print(f"{datetime.now()} {message}")
             return False
