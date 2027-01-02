@@ -450,19 +450,18 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 #     print(f"{datetime.now()} {message[0]}")
 
                 # chzzk_chatFilter에 없는 사람 채팅은 제거
+                user_id = self.get_uid(chat_data)
+                if user_id not in self.init.chatFilter[self.platform].index:
+                    continue
+
+                await change_nickname(self.init, user_id, nickname, self.platform)
+
                 chzzk_filter = self.init.chatFilter[self.platform]
                 if not self.init.DO_TEST and nickname not in chzzk_filter["channelName"].values:
                     continue
 
                 if nickname not in chzzk_filter["channelName"].values:
                     continue
-
-                user_id = self.get_uid(chat_data)
-
-                if user_id not in self.init.chatFilter[self.platform].index:
-                    continue
-
-                await change_nickname(self.init, user_id, nickname, self.platform)
 
                 # self.data.chzzk_chat_msg_List.append([chat_data, chat_type])
                 # 채팅 전송 태스크 생성
