@@ -4,7 +4,7 @@ import asyncio
 import threading
 import pandas as pd
 from json import loads
-from os import environ
+from os import environ, path
 from requests import post
 from random import randint
 from typing import Any, Dict
@@ -580,17 +580,32 @@ def getDefaultHeaders():
     }
 
 def getChzzkHeaders():
+    session = _load_chzzk_session()
+    ua = (
+        session["user_agent"]
+        if session and "user_agent" in session
+        else "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+    )
     return {
-        "User-Agent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
+        "User-Agent": ua,
         "Origin": "https://chzzk.naver.com",
         "Referer": "https://chzzk.naver.com/",
         "Accept": "application/json, text/plain, */*",
         "Accept-Language": "ko-KR,ko;q=0.9,en-US;q=0.8,en;q=0.7",
     }
 
+def _load_chzzk_session():
+    session_path = "chzzk_session.json"
+    if path.exists(session_path):
+        with open(session_path, "r", encoding="utf-8") as f:
+            return loads(f)
+    return None
 
 # 치지직 사이트 접속용 쿠키 반환
 def getChzzkCookie():
+    session = _load_chzzk_session()
+    if session and "cookies" in session:
+        return session["cookies"]
     return {"NID_AUT": environ["NID_AUT"], "NID_SES": environ["NID_SES"]}
 
 
