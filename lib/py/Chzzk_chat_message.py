@@ -62,6 +62,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         self.is_connect = False
         self.start_program = True
         self.user_id_hash = None
+        self.current_is_login = False
 
         self.setup_analyzer(channel_id, channel_name, 'chzzk')
 
@@ -72,16 +73,16 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 asyncio.create_task(change_field_state(self.init.supabase, "chat_json", self.init.chat_json, self.data.channel_id, False))
 
             # 채팅 연결이 꺼진 채널은 대기
-            if not self.init.is_chat_connect[self.data.channel_id]:
-                await asyncio.sleep(5)
-                continue
+            # if not self.init.is_chat_connect[self.data.channel_id]:
+            #     await asyncio.sleep(5)
+            #     continue
 
             # cid가 존제하지 않을 경우
             if not self.data.cid:
                 self.data.cid = self.title_data.loc[self.data.channel_id, 'chatChannelId']
                 if not self.data.cid:
                     print(f"{datetime.now()} {self.data.channel_id} 채널 ID 없음")
-                    await asyncio.sleep(60^60*24)  # 24시간 대기
+                    await asyncio.sleep(60 * 60 * 24)  # 24시간 대기
                     return False
                 await asyncio.sleep(5)
             
@@ -101,6 +102,15 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             connect_start_msg += f", 기존 cid:{self.data.cid}, 지금 {self.title_data.loc[self.data.channel_id, 'chatChannelId']}"
         # print(f"{datetime.now()} {connect_start_msg}")
 
+        # 채널 ID 확인 및 갱신 (소켓 열기 전 먼저 체크)
+        if not await self.get_check_channel_id() or not self.data.cid:
+            await asyncio.sleep(55)
+            return
+
+        if not self.check_live_state_close() and self.title_data.loc[self.data.channel_id, 'state_update_time']['is_firstConnect'] and not await self.is_different_chatChannelId():
+            await asyncio.sleep(0.1)
+            return
+
         async with websockets.connect('wss://kr-ss3.chat.naver.com/chat',
             subprotocols=['chat'],
             extra_headers=getChzzkHeaders(),
@@ -109,13 +119,6 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             self.data.sock = sock
             self.run_analyzer = True
             # self.data.cid = self.title_data.loc[self.data.channel_id, 'chatChannelId']
-
-            # 채널 ID 확인 및 갱신
-            await self.get_check_channel_id()
-            
-            if  not self.check_live_state_close() and self.title_data.loc[self.data.channel_id, 'state_update_time']['is_firstConnect'] and not await self.is_different_chatChannelId():
-                await asyncio.sleep(0.1)
-                return 
             
             # if not if_after_time(self.state_update_time["openDate"], sec = 60) and if_after_time(self.state_update_time["changeChatChannelIdDate"], sec = 60) and not await self.is_different_chatChannelId():
             #     return
@@ -147,6 +150,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
     # 태스크 정리 함수
     async def _cleanup_tasks(self):
         """태스크 정리 함수"""
+        had_connection = bool(self.data.sock or self.tasks)
         
         # 분석기 정리
         # try:
@@ -192,11 +196,13 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         # 5. 시스템 정리 완료 대기
         await asyncio.sleep(0.5)
         
-        print(f"{datetime.now()} {self.data.channel_id} 연결 정리 완료")
+        if had_connection:
+            print(f"{datetime.now()} {self.data.channel_id} 연결 정리 완료")
 
     # 메시지 수신 태스크
     async def _message_receiver(self, message_queue: asyncio.Queue):
         async def should_close_connection():
+            is_mode_changed = getattr(self, "current_is_login", False) != bool(self.init.is_chat_connect[self.data.channel_id])
             is_change_chatChannel = await self.check_change_chatChannel(join_time)
             is_close = self.check_live_state_close()
             is_new_chatChannel = self.title_data.loc[self.data.channel_id, 'state_update_time']['is_firstConnect'] and not is_close
@@ -210,10 +216,10 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 self.run_analyzer = False
                 asyncio.create_task(self.should_offLine())
             
-            if  is_change_chatChannel or is_new_chatChannel or check_chat or is_old_chatChannel or not self.init.is_chat_connect[self.data.channel_id]:
-                print(f"{datetime.now()} should_close_connection {self.data.channel_name} is_change_chatChannel:{is_change_chatChannel},is_new_chatChannel:{is_new_chatChannel}, check_chat:{check_chat},is_old_chatChannel:{is_old_chatChannel}, is_chat_connect:{self.init.is_chat_connect[self.data.channel_id]}")
+            if  is_change_chatChannel or is_new_chatChannel or check_chat or is_old_chatChannel or is_mode_changed:
+                print(f"{datetime.now()} should_close_connection {self.data.channel_name} is_change_chatChannel:{is_change_chatChannel},is_new_chatChannel:{is_new_chatChannel}, check_chat:{check_chat},is_old_chatChannel:{is_old_chatChannel}, is_mode_changed:{is_mode_changed}")
 
-            return not self.run_analyzer and (is_change_chatChannel or is_new_chatChannel or check_chat) or is_old_chatChannel or not self.init.is_chat_connect[self.data.channel_id]
+            return not self.run_analyzer and (is_change_chatChannel or is_new_chatChannel or check_chat) or is_old_chatChannel or is_mode_changed
 
         json_loads = loads
         message_buffer = []
@@ -558,16 +564,18 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
     async def connect(self):
         """연결 수립 함수"""
         sock_response = None
+        self.current_is_login = bool(self.init.is_chat_connect[self.data.channel_id])
         try:
 
             # 액세스 토큰과 추가 토큰 가져오기
-            self.data.accessToken, self.data.extraToken = chzzk_api.fetch_accessToken(self.data.cid, getChzzkCookie())
-            
+            cookies = getChzzkCookie() if self.current_is_login else {}
+            self.data.accessToken, self.data.extraToken = chzzk_api.fetch_accessToken(self.data.cid, cookies)
+
             # 연결 요청 전송
             await self.data.sock.send(dumps(self._CHZZK_CHAT_DICT("connect")))
             sock_response = loads(await self.data.sock.recv())
             self.data.sid = sock_response['bdy']['sid']
-            
+
             # 최근 메시지 요청
             await self.data.sock.send(dumps(self._CHZZK_CHAT_DICT("recentMessageCount", num = 50)))
             sock_response = loads(await self.data.sock.recv())
@@ -629,6 +637,8 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
 
     # 메시지 전송 함수
     async def _send(self, message, command = None, time = datetime.now().timestamp()):
+        if not getattr(self, "current_is_login", False):
+            return
         # 기본 딕셔너리
         default_dict = {
             "ver": 2,
@@ -673,21 +683,17 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         }
         if option == "connect":
             # 연결 요청 딕셔너리
-            if not self.user_id_hash:
-                self.user_id_hash = chzzk_api.fetch_userIdHash(getChzzkCookie())
-            send_dict = {
-                "cmd": CHZZK_CHAT_CMD['connect'],
-                "tid": 1,
-                "bdy": {
-                    "uid": self.user_id_hash,
-                    "devType": 2001,
-                    "accTkn": self.data.accessToken,
-                    "auth": "SEND"
-                }
-            } 
+            if getattr(self, "current_is_login", False):
+                if not self.user_id_hash:
+                    self.user_id_hash = chzzk_api.fetch_userIdHash(getChzzkCookie())
+                uid, auth = self.user_id_hash, "SEND"
+            else:
+                uid, auth = None, "READ"
+            payload = {"cmd": CHZZK_CHAT_CMD['connect'], "tid": 1, "bdy": {"uid": uid, "devType": 2001, "accTkn": self.data.accessToken, "auth": auth}}
+        
         elif option == "recentMessageCount":
             # 최근 메시지 요청 딕셔너리
-            send_dict = {
+            payload = {
                 "cmd": CHZZK_CHAT_CMD['request_recent_chat'],
                 "tid": 2,
                 "sid": self.data.sid,
@@ -702,7 +708,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 "cmd" : CHZZK_CHAT_CMD['pong']
                 }
         
-        return dict(send_dict, **default_dict)
+        return dict(payload, **default_dict)
 
     # 프로필 이미지 가져오기 함수
     async def _get_profile_image(self, uid):
@@ -724,13 +730,18 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
     # 채널 ID 확인 함수
     async def get_check_channel_id(self) -> int:
         try:
-            # 채널 코드로부터 채팅 채널 ID 가져오기
-            self.data.cid = chzzk_api.fetch_chatChannelId(self.init.IDList[self.platform].loc[self.data.channel_id, "uid"], getChzzkCookie())
+            use_login = bool(self.init.is_chat_connect[self.data.channel_id])
+            cookies = getChzzkCookie() if use_login else {}
+            target_uid = self.init.IDList[self.platform].loc[self.data.channel_id, "uid"]
+            cid = chzzk_api.fetch_chatChannelId(target_uid, cookies)
+            if not cid:
+                return False
+            self.data.cid = cid
             return True
-            
-        except Exception as e: 
-            asyncio.create_task(log_error(f"error get_check_channel_id {self.data.channel_id}.{str(e)}"))
+        except Exception as err:
+            asyncio.create_task(log_error(f"get_check_channel_id fail {self.data.channel_id}: {err}"))
         return False
+
 
     # 채팅 채널 ID 가 다른지
     async def is_different_chatChannelId(self, cid = None):
@@ -1028,6 +1039,8 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
 
     # 챗팅 명령어
     async def chat_command(self, userRoleCode: str, nickname: str, chat: str, time: int) -> bool:
+        if not getattr(self, "current_is_login", False):
+            return False
         # 빅헤드가 아니면 동작 안함
         if (nickname == "ai코딩" and chat[0] == "[" and chat[-1] == "]"):
             return True
@@ -1265,11 +1278,14 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             return True
         
     async def check_change_chatChannel(self, connect_time):
-        if not if_after_time(self.state_update_time["openDate"], sec = 60) and if_after_time(connect_time, sec = 60):
-            cid = chzzk_api.fetch_chatChannelId(self.init.IDList[self.platform].loc[self.data.channel_id, "uid"], getChzzkCookie())
-            if await self.is_different_chatChannelId(cid):
-                print(f"{datetime.now()} check {self.data.channel_id},{self.data.cid},cid check_live_state_close")
-                # asyncio.create_task(change_field_state("chat_json", self.init.chat_json, self.data.channel_id))
+        open_date = self.state_update_time["openDate"]
+        if not if_after_time(open_date, sec=60) and if_after_time(connect_time, sec=60):
+            use_login = bool(self.init.is_chat_connect[self.data.channel_id])
+            cookies = getChzzkCookie() if use_login else {}
+            target_uid = self.init.IDList[self.platform].loc[self.data.channel_id, "uid"]
+            latest_cid = chzzk_api.fetch_chatChannelId(target_uid, cookies)
+            if latest_cid and await self.is_different_chatChannelId(latest_cid):
+                print(f"{datetime.now()} cid changed {self.data.channel_id}: {self.data.cid} -> {latest_cid}")
                 return True
         return False
 
