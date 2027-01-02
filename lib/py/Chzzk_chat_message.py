@@ -144,6 +144,10 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
                 asyncio.create_task(self._message_processor(message_queue)),  # 메시지 처리
                 # asyncio.create_task(self._post_chat()),  # 주석 처리된 채팅 전송
             ]
+
+            # 비로그인 모드일 때만 60초 서버 타임아웃 방어용 핑 태스크 추가
+            if not getattr(self, "current_is_login", False):
+                self.tasks.append(asyncio.create_task(self._ping()))
             
             await asyncio.gather(self.tasks[0], self.tasks[1])  # 태스크 실행
 
@@ -539,12 +543,12 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         ping_interval = 10  # 핑 간격(초)
         
         try:
-            while self.data.sock and not self.data.sock.state.name == 'CLOSED':
+            while self.data.sock and self.data.sock.state.name != 'CLOSED':
                 try:
                     # 핑 메시지 전송
                     await asyncio.sleep(0.0001)
                     await self.data.sock.send(dumps(self._CHZZK_CHAT_DICT("pong")))
-                except websockets.exceptions.ConnectionClosedOK as e: 
+                except websockets.exceptions.ConnectionClosed:
                     break
                 
                 try:
