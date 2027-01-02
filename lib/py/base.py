@@ -598,7 +598,7 @@ def _load_chzzk_session():
     session_path = "chzzk_session.json"
     if path.exists(session_path):
         with open(session_path, "r", encoding="utf-8") as f:
-            return loads(f)
+            return loads(f.read())
     return None
 
 # 치지직 사이트 접속용 쿠키 반환
