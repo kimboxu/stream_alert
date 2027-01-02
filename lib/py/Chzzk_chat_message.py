@@ -380,7 +380,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         # 핑 메시지 처리
         if chat_type == "핑": 
             await self.data.sock.send(dumps(self._CHZZK_CHAT_DICT("pong")))
-            print(f"{datetime.now()} [{chat_type} - ping]")
+            # print(f"{datetime.now()} [{chat_type} - ping]")
             return False
         
         # 에러 체크
