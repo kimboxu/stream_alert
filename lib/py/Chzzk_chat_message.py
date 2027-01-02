@@ -12,7 +12,8 @@ from cmd_type import CHZZK_CHAT_CMD, CHZZK_DONATION_CMD
 from make_log_api_performance import PerformanceManager
 from base import  (
     initVar,
-    getChzzkCookie, 
+    getChzzkCookie,
+    getChzzkHeaders,
     change_field_state,
     save_airing_data, 
     if_after_time, 
@@ -60,6 +61,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
 
         self.is_connect = False
         self.start_program = True
+        self.user_id_hash = None
 
         self.setup_analyzer(channel_id, channel_name, 'chzzk')
 
@@ -99,9 +101,11 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
             connect_start_msg += f", 기존 cid:{self.data.cid}, 지금 {self.title_data.loc[self.data.channel_id, 'chatChannelId']}"
         # print(f"{datetime.now()} {connect_start_msg}")
 
-        async with websockets.connect('wss://kr-ss3.chat.naver.com/chat', 
-                                    subprotocols=['chat'], 
-                                    ping_interval=None) as sock:
+        async with websockets.connect('wss://kr-ss3.chat.naver.com/chat',
+            subprotocols=['chat'],
+            extra_headers=getChzzkHeaders(),
+            ping_interval=None
+        ) as sock:
             self.data.sock = sock
             self.run_analyzer = True
             # self.data.cid = self.title_data.loc[self.data.channel_id, 'chatChannelId']
@@ -132,7 +136,7 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
 
             # 필요한 비동기 태스크 생성 및 시작
             self.tasks = [
-                asyncio.create_task(self._ping()),  # 핑 유지
+                # asyncio.create_task(self._ping()),  # 핑 유지
                 asyncio.create_task(self._message_receiver(message_queue)),  # 메시지 수신
                 asyncio.create_task(self._message_processor(message_queue)),  # 메시지 처리
                 # asyncio.create_task(self._post_chat()),  # 주석 처리된 채팅 전송
@@ -670,11 +674,13 @@ class chzzk_chat_message(ChatMessageWithAnalyzer):
         }
         if option == "connect":
             # 연결 요청 딕셔너리
+            if not self.user_id_hash:
+                self.user_id_hash = chzzk_api.fetch_userIdHash(getChzzkCookie())
             send_dict = {
                 "cmd": CHZZK_CHAT_CMD['connect'],
                 "tid": 1,
                 "bdy": {
-                    "uid": chzzk_api.fetch_userIdHash(getChzzkCookie()),
+                    "uid": self.user_id_hash,
                     "devType": 2001,
                     "accTkn": self.data.accessToken,
                     "auth": "SEND"

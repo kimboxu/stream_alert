@@ -410,10 +410,10 @@ def _get_platform_configs() -> Dict[str, PlatformConfig]:
 def _get_headers(platform: str) -> Dict[str, str]:
     """플랫폼별 헤더 반환"""
     # base.py의 함수들을 임포트해서 사용
-    from base import getDefaultHeaders, getTwitchHeaders
+    from base import getDefaultHeaders, getTwitchHeaders, getChzzkHeaders
 
     if platform == "chzzk":
-        return getDefaultHeaders()
+        return getChzzkHeaders()
     elif platform == "twitch":
         return getTwitchHeaders()
     else:
